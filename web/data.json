@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-11-28T04:42+00:00",
+ "generated_at": "2026-11-29T03:39+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-10-30",
   "2026-10-31",
   "2026-11-01",
   "2026-11-02",
@@ -43,7 +42,8 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,8 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 70
+  "corroborating": 77,
+  "unverified": 1
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -318,8 +319,15 @@
     21,
     25
    ],
-   "indicator": null,
-   "new_papers_12m": 218,
+   "indicator": {
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "name": "Population ages 65 and above (% of total population)",
+    "year": 2025,
+    "value": 16.017421033045,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
+   },
+   "new_papers_12m": 220,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -664,9 +672,79 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 102167,
+   "new_papers_12m": 102352,
    "plan": null,
    "evidence": [
+    {
+     "tier": "news",
+     "title": "Estimated 31 , 000 Louisiana youths with depression went without care",
+     "date": "20261128",
+     "source": "ktbs.com",
+     "domain": "ktbs.com",
+     "doi_or_url": "https://www.ktbs.com/health/estimated-31-000-louisiana-youths-with-depression-went-without-care/article_deaaf81e-661b-557a-ba48-969f3d2feabe.html",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "La enfermedad mental está claramente influida por la personalidad . ¿ Pero cómo ? ",
+     "date": "20261128",
+     "source": "lanacion.com.ar",
+     "domain": "lanacion.com.ar",
+     "doi_or_url": "https://www.lanacion.com.ar/sociedad/la-enfermedad-mental-esta-claramente-influida-por-la-personalidad-pero-como-nid28112026/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "From Knowledge to Action : Rooted Food is Medicine Programs Build Confidence for Better Health Across Santa Barbara County",
+     "date": "20261128",
+     "source": "independent.com",
+     "domain": "independent.com",
+     "doi_or_url": "https://www.independent.com/2026/11/28/from-knowledge-to-action-rooteds-food-is-medicine-programs-build-confidence-for-better-health-across-santa-barbara-county/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "Sisters strike back : have women finally had enough of the caring burden ? ",
+     "date": "20261128",
+     "source": "theguardian.com",
+     "domain": "theguardian.com",
+     "doi_or_url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sisters-strike-back-have-women-finally-had-enough-of-the-caring-burden",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "Sisters strike back : have women finally had enough of the caring burden ? ",
+     "date": "20261128",
+     "source": "aol.co.uk",
+     "domain": "aol.co.uk",
+     "doi_or_url": "https://www.aol.co.uk/articles/sisters-strike-back-women-finally-130040000.html",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "WWE Alexa Bliss Explains How She Overcame Eating Disorder",
+     "date": "20261128",
+     "source": "wrestlinginc.com",
+     "domain": "wrestlinginc.com",
+     "doi_or_url": "https://www.wrestlinginc.com/2327603/wwe-alexa-bliss-explains-overcame-eating-disorder/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "Value before valuation : Why Alkemi Growth Capital is betting on businesses built to last",
+     "date": "20261128",
+     "source": "adgully.com",
+     "domain": "adgully.com",
+     "doi_or_url": "https://www.adgully.com/post/24437/value-before-valuation-why-alkemi-growth-capital-is-betting-on-businesses-built-to-last",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
@@ -685,7 +763,7 @@
      "source": "Science China Information Sciences",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1007/s11432-025-4665-8",
-     "cited_by": 624,
+     "cited_by": 625,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -696,7 +774,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 361,
+     "cited_by": 362,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -707,7 +785,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 341,
+     "cited_by": 342,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -797,7 +875,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 1744,
+   "new_papers_12m": 1743,
    "plan": null,
    "evidence": [
     {
@@ -851,7 +929,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 51,
+     "cited_by": 53,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -922,8 +1000,15 @@
     6,
     6
    ],
-   "indicator": null,
-   "new_papers_12m": 766,
+   "indicator": {
+    "indicator": "FB.BNK.CAPA.ZS",
+    "name": "Bank capital to assets ratio (%)",
+    "year": 2024,
+    "value": 11.125634912273,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
+   },
+   "new_papers_12m": 765,
    "plan": null,
    "evidence": [
     {
@@ -933,7 +1018,7 @@
      "source": "Green Technology Resilience and Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1007/s44173-026-00029-9",
-     "cited_by": 28,
+     "cited_by": 29,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1056,7 +1141,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 206,
+   "new_papers_12m": 208,
    "plan": null,
    "evidence": [
     {
@@ -1088,7 +1173,7 @@
      "source": "npj Clean Water",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41545-026-00557-8",
-     "cited_by": 23,
+     "cited_by": 24,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1189,7 +1274,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 672,
+   "new_papers_12m": 676,
    "plan": null,
    "evidence": [
     {
@@ -1322,7 +1407,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 858,
+   "new_papers_12m": 859,
    "plan": null,
    "evidence": [
     {
@@ -1354,7 +1439,7 @@
      "source": "npj Clean Water",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41545-026-00557-8",
-     "cited_by": 23,
+     "cited_by": 24,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1457,7 +1542,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 137,
+   "new_papers_12m": 136,
    "plan": {
     "predict": [
      {
@@ -1757,7 +1842,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-35164-7",
-     "cited_by": 9,
+     "cited_by": 10,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1850,8 +1935,15 @@
     4,
     8
    ],
-   "indicator": null,
-   "new_papers_12m": 267,
+   "indicator": {
+    "indicator": "FS.AST.PRVT.GD.ZS",
+    "name": "Domestic credit to private sector (% of GDP)",
+    "year": 2025,
+    "value": 143.080092396055,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
+   },
+   "new_papers_12m": 266,
    "plan": {
     "predict": [
      {
@@ -2187,7 +2279,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": 47,
+   "new_papers_12m": 46,
    "plan": null,
    "evidence": [
     {
@@ -2225,22 +2317,22 @@
     },
     {
      "tier": "research",
-     "title": "Evolutionary fraud, the global scamming ecosystem and a typology of actors",
-     "date": "2026-02-25",
-     "source": "International journal of law, crime and justice",
+     "title": "The industrialisation of fraud: understanding fraud in a digital era",
+     "date": "2026-02-27",
+     "source": "Legal Studies",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
-     "cited_by": 15,
+     "doi_or_url": "https://doi.org/10.1017/lst.2025.10101",
+     "cited_by": 4,
      "problem": "online-fraud",
      "status": "corroborating"
     },
     {
      "tier": "research",
-     "title": "AI-Empowered Responsive Regulation for Preventing Future Crimes: An Empirical Inquiry into the Regulatory Pyramid to Combat Future Crimes in China and Southeast Asia",
-     "date": "2025-11-28",
-     "source": "Asian Journal of Criminology",
+     "title": "Evolutionary fraud, the global scamming ecosystem and a typology of actors",
+     "date": "2026-02-25",
+     "source": "International journal of law, crime and justice",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s11417-025-09477-x",
+     "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
      "cited_by": 15,
      "problem": "online-fraud",
      "status": "corroborating"
@@ -2319,9 +2411,19 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 7766,
+   "new_papers_12m": 7808,
    "plan": null,
    "evidence": [
+    {
+     "tier": "news",
+     "title": "India ₹6 - 7 Trillion Annual Energy Import Bill : PM Advisor Highlights Vulnerability",
+     "date": "20261128",
+     "source": "rediff.com",
+     "domain": "rediff.com",
+     "doi_or_url": "https://www.rediff.com/business/report/indias-6-7-trillion-annual-energy-import-bill-pms-advisor-highlights-vulnerability/20261128.htm",
+     "problem": "energy-security",
+     "status": "unverified"
+    },
     {
      "tier": "research",
      "title": "Quantum Topological Autonomous Decision Ecosystems for Geoeconomic Risk, Climate, Energy Markets, Smart Cities and Resilient Global Infrastructure",
@@ -2574,7 +2676,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 425,
+   "new_papers_12m": 424,
    "plan": null,
    "evidence": [
     {
