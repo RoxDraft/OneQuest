@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-11-30T04:07+00:00",
+ "generated_at": "2026-12-01T11:46+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-01",
   "2026-11-02",
   "2026-11-03",
   "2026-11-04",
@@ -43,7 +42,8 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 70
+  "corroborating": 65
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -318,15 +318,8 @@
     21,
     25
    ],
-   "indicator": {
-    "indicator": "SP.POP.65UP.TO.ZS",
-    "name": "Population ages 65 and above (% of total population)",
-    "year": 2025,
-    "value": 16.017421033045,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
-   },
-   "new_papers_12m": 220,
+   "indicator": null,
+   "new_papers_12m": 214,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -555,6 +548,17 @@
     },
     {
      "tier": "research",
+     "title": "Exploring barriers and facilitators in primary oral health services: step towards Universal Health Coverage",
+     "date": "2026-02-02",
+     "source": "BMC Health Services Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1186/s12913-026-14140-x",
+     "cited_by": 7,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Economic burden of dengue in Puerto Rico, 2010–2023",
      "date": "2026-01-27",
      "source": "Infectious Diseases of Poverty",
@@ -582,17 +586,6 @@
      "source": "Health Expectations",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1111/hex.70537",
-     "cited_by": 6,
-     "problem": "elder-care",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Mobile Health Clinics and Telehealth Outreach in Thailand: A Focus on Elderly Care and NCDs",
-     "date": "2025-12-01",
-     "source": "Journal of Multidisciplinary Healthcare",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.2147/jmdh.s559594",
      "cited_by": 6,
      "problem": "elder-care",
      "status": "corroborating"
@@ -663,15 +656,8 @@
     20,
     23
    ],
-   "indicator": {
-    "indicator": "SH.STA.SUIC.P5",
-    "name": "Suicide mortality rate (per 100,000 population)",
-    "year": 2021,
-    "value": 16.59,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
-   },
-   "new_papers_12m": 102221,
+   "indicator": null,
+   "new_papers_12m": 101397,
    "plan": null,
    "evidence": [
     {
@@ -681,18 +667,18 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 342,
+     "cited_by": 345,
      "problem": "mental-health",
      "status": "corroborating"
     },
     {
      "tier": "research",
-     "title": "Towards reasoning era: a survey of long chain-of-thought for reasoning large language models",
-     "date": "2026-05-12",
-     "source": "Science China Information Sciences",
+     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
+     "date": "2026-03-30",
+     "source": "Patterns",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s11432-025-4665-8",
-     "cited_by": 626,
+     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
+     "cited_by": 297,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +689,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 362,
+     "cited_by": 371,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +700,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 342,
+     "cited_by": 348,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +711,7 @@
      "source": "ACM Computing Surveys",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3773080",
-     "cited_by": 300,
+     "cited_by": 304,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -796,15 +782,8 @@
     6,
     5
    ],
-   "indicator": {
-    "indicator": "SL.UEM.1524.ZS",
-    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
-    "year": 2025,
-    "value": 4.531,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
-   },
-   "new_papers_12m": 1747,
+   "indicator": null,
+   "new_papers_12m": 1741,
    "plan": null,
    "evidence": [
     {
@@ -930,20 +909,9 @@
     6
    ],
    "indicator": null,
-   "new_papers_12m": 765,
+   "new_papers_12m": 762,
    "plan": null,
    "evidence": [
-    {
-     "tier": "research",
-     "title": "Financial mechanisms for advancing environmental sustainability: a comprehensive review",
-     "date": "2026-03-04",
-     "source": "Green Technology Resilience and Sustainability",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s44173-026-00029-9",
-     "cited_by": 29,
-     "problem": "sme-credit",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "Macroeconomic and Structural Determinants of Formal Business Entry in ASEAN: Evidence from a Linear Mixed-Effects Model Using World Development Indicators",
@@ -951,7 +919,7 @@
      "source": "Journal of Enterprise Strategy and Management Innovation",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.65166/bh0gx302",
-     "cited_by": 21,
+     "cited_by": 22,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -963,6 +931,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18020732",
      "cited_by": 33,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
+     "date": "2026-01-05",
+     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1002/wene.70020",
+     "cited_by": 18,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1055,17 +1034,21 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
-   "new_papers_12m": 210,
+   "indicator": null,
+   "new_papers_12m": 200,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Midstream geopolitics: Processing power in critical mineral supply chains",
+     "date": "2026-07-17",
+     "source": "Political Geography",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.polgeo.2026.103626",
+     "cited_by": 12,
+     "problem": "battery-recycling",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Integrating Geoeconomics into the GPN Framework: The Internationalization of Chinese EV Battery Firms amid China–EU Strategic Interaction",
@@ -1074,28 +1057,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00130095.2026.2630648",
      "cited_by": 18,
-     "problem": "battery-recycling",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "A Review of Nickel and Cobalt from Laterite Ores: Toward Sustainable Extraction Pathways for the Battery Industry",
-     "date": "2026-02-21",
-     "source": "Journal of Sustainable Metallurgy",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s40831-026-01439-6",
-     "cited_by": 35,
-     "problem": "battery-recycling",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Beyond the flush: a review of wastewater circular systems",
-     "date": "2026-02-16",
-     "source": "npj Clean Water",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41545-026-00557-8",
-     "cited_by": 24,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1118,6 +1079,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
      "cited_by": 26,
+     "problem": "battery-recycling",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Technical and Vocational Education and Training (TVET) and Quality of Economic Development (QED) in China: Based on Panel Threshold Regression",
+     "date": "2025-12-17",
+     "source": "Sustainability",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/su172411322",
+     "cited_by": 11,
      "problem": "battery-recycling",
      "status": "corroborating"
     }
@@ -1188,73 +1160,10 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.0776442074561,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": 683,
+   "indicator": null,
+   "new_papers_12m": null,
    "plan": null,
-   "evidence": [
-    {
-     "tier": "research",
-     "title": "OM Forum—Supply Chain Management in the AI Era: A Vision Statement from the Operations Management Community",
-     "date": "2026-03-26",
-     "source": "Manufacturing & Service Operations Management",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
-     "cited_by": 37,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Reviewing the socio-technical dynamics of AI, data centers and digitalization on energy and the environment",
-     "date": "2026-03-12",
-     "source": "Renewable and Sustainable Energy Reviews",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.rser.2026.116861",
-     "cited_by": 34,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Clinical-grade autonomous cytopathology through whole-slide edge tomography",
-     "date": "2026-02-18",
-     "source": "Nature",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
-     "cited_by": 18,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "AI-Enhanced What-If Scenario Analysis in Supply Chain Digital Twins: A Multi-Objective Trade-Off Perspective on Cost, Resilience, and Carbon Efficiency",
-     "date": "2026-01-28",
-     "source": "Journal of Computing Innovations and Applications",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.63575/cia.2026.40108",
-     "cited_by": 20,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Artificial intelligence and robotics in predictive maintenance: a comprehensive review",
-     "date": "2026-01-07",
-     "source": "Frontiers in Mechanical Engineering",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3389/fmech.2025.1722114",
-     "cited_by": 38,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    }
-   ]
+   "evidence": []
   },
   {
    "id": "food-loss",
@@ -1321,15 +1230,8 @@
     17,
     15
    ],
-   "indicator": {
-    "indicator": "AG.PRD.FOOD.XD",
-    "name": "Food production index (2014-2016 = 100)",
-    "year": 2024,
-    "value": 98.91,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
-   },
-   "new_papers_12m": 864,
+   "indicator": null,
+   "new_papers_12m": 829,
    "plan": null,
    "evidence": [
     {
@@ -1345,23 +1247,12 @@
     },
     {
      "tier": "research",
-     "title": "The Valorization of Agrifood Byproducts and Waste to Advance the Sustainable Development Goals: Current State and New Perspectives",
-     "date": "2026-02-24",
-     "source": "Sustainability",
+     "title": "Recent Advances in Microalgae Cultivation Systems: Toward Autonomous Architecture",
+     "date": "2026-03-12",
+     "source": "Fermentation",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/su18052165",
-     "cited_by": 60,
-     "problem": "food-loss",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Beyond the flush: a review of wastewater circular systems",
-     "date": "2026-02-16",
-     "source": "npj Clean Water",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41545-026-00557-8",
-     "cited_by": 24,
+     "doi_or_url": "https://doi.org/10.3390/fermentation12030147",
+     "cited_by": 13,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1373,6 +1264,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
      "cited_by": 29,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The emerging role of Fungi in sustainable farming and global food security",
+     "date": "2025-12-31",
+     "source": "Mycosphere",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.5943/mycosphere/16/1/37",
+     "cited_by": 14,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1456,15 +1358,8 @@
     12,
     12
    ],
-   "indicator": {
-    "indicator": "EN.ATM.PM25.MC.M3",
-    "name": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
-    "year": 2023,
-    "value": 23.4870743016258,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
-   },
-   "new_papers_12m": 136,
+   "indicator": null,
+   "new_papers_12m": 130,
    "plan": {
     "predict": [
      {
@@ -1764,7 +1659,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-35164-7",
-     "cited_by": 10,
+     "cited_by": 11,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1786,7 +1681,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18010311",
-     "cited_by": 9,
+     "cited_by": 10,
      "problem": "pm25",
      "status": "corroborating"
     }
@@ -1857,15 +1752,8 @@
     4,
     8
    ],
-   "indicator": {
-    "indicator": "FS.AST.PRVT.GD.ZS",
-    "name": "Domestic credit to private sector (% of GDP)",
-    "year": 2025,
-    "value": 143.080092396055,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
-   },
-   "new_papers_12m": 268,
+   "indicator": null,
+   "new_papers_12m": 264,
    "plan": {
     "predict": [
      {
@@ -2079,7 +1967,7 @@
      "source": "Asian Financial Economics and Policy",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.65166/p4hr6f59",
-     "cited_by": 10,
+     "cited_by": 12,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2193,14 +2081,7 @@
     2,
     5
    ],
-   "indicator": {
-    "indicator": "IT.NET.USER.ZS",
-    "name": "Individuals using the Internet (% of population)",
-    "year": 2024,
-    "value": 90.86718789,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 48,
    "plan": null,
    "evidence": [
@@ -2325,15 +2206,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 7856,
+   "indicator": null,
+   "new_papers_12m": 7845,
    "plan": null,
    "evidence": [
     {
@@ -2386,7 +2260,7 @@
      "date": "2026-01-02",
      "source": "Global Research Journal of Natural Science and Technology",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.53762/grjnst.03.03.19",
+     "doi_or_url": "https://openalex.org/W7215909001",
      "cited_by": 89,
      "problem": "energy-security",
      "status": "corroborating"
@@ -2457,7 +2331,7 @@
     13
    ],
    "indicator": null,
-   "new_papers_12m": 124,
+   "new_papers_12m": 125,
    "plan": null,
    "evidence": [
     {
@@ -2484,6 +2358,17 @@
     },
     {
      "tier": "research",
+     "title": "Exploring the Icarus Paradox in Indonesia's Specialist Medical Education System Using the Public Perspective From Online Media: Convergent Mixed Methods Study",
+     "date": "2026-01-26",
+     "source": "JMIR Medical Education",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.2196/60452",
+     "cited_by": 6,
+     "problem": "rural-doctors",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Comparative Epidemiology of Machine and Deep Learning Diagnostics in Diabetes and Sickle Cell Disease: Africa’s Challenges, Global Non-Communicable Disease Opportunities",
      "date": "2026-01-16",
      "source": "Electronics",
@@ -2501,17 +2386,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.2147/jmdh.s559594",
      "cited_by": 6,
-     "problem": "rural-doctors",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Legal Aspects of Patient Data Governance in Digital Health: A Comparative Analytical Study of UAE and Indonesian Legislation",
-     "date": "2025-11-30",
-     "source": "Journal of Indonesian Legal Studies",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.15294/jils.v10i2.10025",
-     "cited_by": 11,
      "problem": "rural-doctors",
      "status": "corroborating"
     }
@@ -2581,7 +2455,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 425,
+   "new_papers_12m": 384,
    "plan": null,
    "evidence": [
     {
@@ -2592,6 +2466,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/environments13020116",
      "cited_by": 16,
+     "problem": "groundwater",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Neural network-based prediction of water contamination dynamics in a rapidly developing tropical region",
+     "date": "2026-02-04",
+     "source": "Case Studies in Chemical and Environmental Engineering",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.cscee.2026.101342",
+     "cited_by": 18,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2613,18 +2498,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 50,
-     "problem": "groundwater",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Interactions of microplastics with heavy metals in the aquatic environment: Mechanisms and mitigation",
-     "date": "2025-12-22",
-     "source": "Journal of Hazardous Materials Advances",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.hazadv.2025.100984",
-     "cited_by": 36,
+     "cited_by": 51,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2707,14 +2581,7 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 72,
    "plan": null,
    "evidence": [
