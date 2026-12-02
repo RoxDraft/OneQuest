@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-01T11:46+00:00",
+ "generated_at": "2026-12-02T18:08+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-02",
   "2026-11-03",
   "2026-11-04",
   "2026-11-05",
@@ -43,7 +42,8 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 65
+  "corroborating": 80
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -318,8 +318,15 @@
     21,
     25
    ],
-   "indicator": null,
-   "new_papers_12m": 214,
+   "indicator": {
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "name": "Population ages 65 and above (% of total population)",
+    "year": 2025,
+    "value": 16.017421033045,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
+   },
+   "new_papers_12m": 212,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -553,7 +560,7 @@
      "source": "BMC Health Services Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1186/s12913-026-14140-x",
-     "cited_by": 7,
+     "cited_by": 6,
      "problem": "elder-care",
      "status": "corroborating"
     },
@@ -656,10 +663,117 @@
     20,
     23
    ],
-   "indicator": null,
-   "new_papers_12m": 101397,
+   "indicator": {
+    "indicator": "SH.STA.SUIC.P5",
+    "name": "Suicide mortality rate (per 100,000 population)",
+    "year": 2021,
+    "value": 16.59,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
+   },
+   "new_papers_12m": 101551,
    "plan": null,
    "evidence": [
+    {
+     "tier": "news",
+     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
+     "date": "20261202",
+     "source": "home.nzcity.co.nz",
+     "domain": "home.nzcity.co.nz",
+     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
+     "date": "20261202",
+     "source": "home.nzcity.co.nz",
+     "domain": "home.nzcity.co.nz",
+     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129&fm=psp,tsf",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
+     "date": "20261202",
+     "source": "home.nzcity.co.nz",
+     "domain": "home.nzcity.co.nz",
+     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129&fm=psp,tst",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "The challenges these hopeful parents faced with IVF",
+     "date": "20261202",
+     "source": "abc.net.au",
+     "domain": "abc.net.au",
+     "doi_or_url": "https://www.abc.net.au/news/2026-12-02/true-cost-of-ivf-for-hopeful-parents/107419968",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "Sofía Gonet ,  La Reini , reveló que le diagnosticaron depresión :  Normalicemos hacernos cargo y pedir ayuda  - La influencer y exparticipante de MasterChef Celebrity contó en TikTok que debió adelantar su regreso desde París tras sufrir severos epi...",
+     "date": "20261201",
+     "source": "elliberal.com.ar",
+     "domain": "elliberal.com.ar",
+     "doi_or_url": "https://www.elliberal.com.ar/nota/99689/2026/12/sofia-gonet-la-reini-revelo-que-le-diagnosticaron-depresion--normalicemos-hacernos-cargo-y-pedir-ayuda",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "What the 67th National Council on Health Means for State Health Commitments in 2027 - Nigeria Health Watch Nigeria Health Watch",
+     "date": "20261201",
+     "source": "nigeriahealthwatch.com",
+     "domain": "nigeriahealthwatch.com",
+     "doi_or_url": "https://nigeriahealthwatch.com/articles/thought-leadership/what-the-67th-national-council-on-health-means-for-states-health-commitments-in-2027/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "What losing a front tooth taught me about the cost of dental care | Merimbula News Weekly",
+     "date": "20261201",
+     "source": "merimbulanewsweekly.com.au",
+     "domain": "merimbulanewsweekly.com.au",
+     "doi_or_url": "https://www.merimbulanewsweekly.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "What losing a front tooth taught me about the cost of dental care | Milton Ulladulla Times",
+     "date": "20261201",
+     "source": "ulladullatimes.com.au",
+     "domain": "ulladullatimes.com.au",
+     "doi_or_url": "https://www.ulladullatimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "What losing a front tooth taught me about the cost of dental care | Braidwood Times",
+     "date": "20261201",
+     "source": "braidwoodtimes.com.au",
+     "domain": "braidwoodtimes.com.au",
+     "doi_or_url": "https://www.braidwoodtimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "news",
+     "title": "What losing a front tooth taught me about the cost of dental care | The Inverell Times",
+     "date": "20261201",
+     "source": "inverelltimes.com.au",
+     "domain": "inverelltimes.com.au",
+     "doi_or_url": "https://www.inverelltimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
@@ -678,7 +792,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 297,
+     "cited_by": 298,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -689,7 +803,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 371,
+     "cited_by": 372,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -700,7 +814,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 348,
+     "cited_by": 349,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -782,8 +896,15 @@
     6,
     5
    ],
-   "indicator": null,
-   "new_papers_12m": 1741,
+   "indicator": {
+    "indicator": "SL.UEM.1524.ZS",
+    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+    "year": 2025,
+    "value": 4.531,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
+   },
+   "new_papers_12m": 1815,
    "plan": null,
    "evidence": [
     {
@@ -826,7 +947,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 70,
+     "cited_by": 71,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -837,7 +958,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 53,
+     "cited_by": 54,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -908,8 +1029,15 @@
     6,
     6
    ],
-   "indicator": null,
-   "new_papers_12m": 762,
+   "indicator": {
+    "indicator": "FB.BNK.CAPA.ZS",
+    "name": "Bank capital to assets ratio (%)",
+    "year": 2024,
+    "value": 11.125634912273,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
+   },
+   "new_papers_12m": 769,
    "plan": null,
    "evidence": [
     {
@@ -963,7 +1091,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su172310799",
-     "cited_by": 28,
+     "cited_by": 29,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1034,8 +1162,15 @@
     13,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 200,
+   "indicator": {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy consumption (% of total final energy consumption)",
+    "year": 2021,
+    "value": 19,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
+   },
+   "new_papers_12m": 209,
    "plan": null,
    "evidence": [
     {
@@ -1160,10 +1295,73 @@
     30,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": null,
+   "indicator": {
+    "indicator": "SE.TER.ENRR",
+    "name": "School enrollment, tertiary (% gross)",
+    "year": 2025,
+    "value": 49.0776442074561,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
+   },
+   "new_papers_12m": 712,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Enabling Flexible, Resilient, and Sustainable Supply Chains through Metaverse Technologies",
+     "date": "2026-04-02",
+     "source": "Global Journal of Flexible Systems Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1007/s40171-026-00490-2",
+     "cited_by": 16,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "OM Forum—Supply Chain Management in the AI Era: A Vision Statement from the Operations Management Community",
+     "date": "2026-03-26",
+     "source": "Manufacturing & Service Operations Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
+     "cited_by": 37,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Clinical-grade autonomous cytopathology through whole-slide edge tomography",
+     "date": "2026-02-18",
+     "source": "Nature",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
+     "cited_by": 18,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Adaptive and risk recovery strategies for enhancing supply chain network resilience: a cascading failure perspective",
+     "date": "2026-02-16",
+     "source": "Annals of Operations Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1007/s10479-026-07070-8",
+     "cited_by": 16,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "AI-Enhanced What-If Scenario Analysis in Supply Chain Digital Twins: A Multi-Objective Trade-Off Perspective on Cost, Resilience, and Carbon Efficiency",
+     "date": "2026-01-28",
+     "source": "Journal of Computing Innovations and Applications",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.63575/cia.2026.40108",
+     "cited_by": 20,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "food-loss",
@@ -1230,7 +1428,14 @@
     17,
     15
    ],
-   "indicator": null,
+   "indicator": {
+    "indicator": "AG.PRD.FOOD.XD",
+    "name": "Food production index (2014-2016 = 100)",
+    "year": 2024,
+    "value": 98.91,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
+   },
    "new_papers_12m": 829,
    "plan": null,
    "evidence": [
@@ -1241,7 +1446,7 @@
      "source": "JOURNAL OF CHEMICAL ENGINEERING OF JAPAN",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00219592.2026.2662789",
-     "cited_by": 18,
+     "cited_by": 19,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1285,7 +1490,7 @@
      "source": "Telecom",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 39,
+     "cited_by": 40,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1358,8 +1563,15 @@
     12,
     12
    ],
-   "indicator": null,
-   "new_papers_12m": 130,
+   "indicator": {
+    "indicator": "EN.ATM.PM25.MC.M3",
+    "name": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
+    "year": 2023,
+    "value": 23.4870743016258,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
+   },
+   "new_papers_12m": 127,
    "plan": {
     "predict": [
      {
@@ -1752,8 +1964,15 @@
     4,
     8
    ],
-   "indicator": null,
-   "new_papers_12m": 264,
+   "indicator": {
+    "indicator": "FS.AST.PRVT.GD.ZS",
+    "name": "Domestic credit to private sector (% of GDP)",
+    "year": 2025,
+    "value": 143.080092396055,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
+   },
+   "new_papers_12m": 266,
    "plan": {
     "predict": [
      {
@@ -2011,7 +2230,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su172310799",
-     "cited_by": 28,
+     "cited_by": 29,
      "problem": "household-debt",
      "status": "corroborating"
     }
@@ -2081,8 +2300,15 @@
     2,
     5
    ],
-   "indicator": null,
-   "new_papers_12m": 48,
+   "indicator": {
+    "indicator": "IT.NET.USER.ZS",
+    "name": "Individuals using the Internet (% of population)",
+    "year": 2024,
+    "value": 90.86718789,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
+   },
+   "new_papers_12m": 52,
    "plan": null,
    "evidence": [
     {
@@ -2206,8 +2432,15 @@
     30,
     30
    ],
-   "indicator": null,
-   "new_papers_12m": 7845,
+   "indicator": {
+    "indicator": "EG.IMP.CONS.ZS",
+    "name": "Energy imports, net (% of energy use)",
+    "year": 2024,
+    "value": 57.2704702560609,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
+   },
+   "new_papers_12m": 8082,
    "plan": null,
    "evidence": [
     {
@@ -2330,8 +2563,15 @@
     9,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 125,
+   "indicator": {
+    "indicator": "SH.MED.PHYS.ZS",
+    "name": "Physicians (per 1,000 people)",
+    "year": 2021,
+    "value": 0.541,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
+   },
+   "new_papers_12m": 123,
    "plan": null,
    "evidence": [
     {
@@ -2358,6 +2598,17 @@
     },
     {
      "tier": "research",
+     "title": "Economic changes and public health resources associated with satisfaction toward the state health service system among older adults under the Universal Coverage Scheme across 77 provinces in Thailand, 2017–2024",
+     "date": "2026-03-27",
+     "source": "International Journal for Equity in Health",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1186/s12939-026-02820-3",
+     "cited_by": 5,
+     "problem": "rural-doctors",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Exploring the Icarus Paradox in Indonesia's Specialist Medical Education System Using the Public Perspective From Online Media: Convergent Mixed Methods Study",
      "date": "2026-01-26",
      "source": "JMIR Medical Education",
@@ -2375,17 +2626,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/electronics15020394",
      "cited_by": 8,
-     "problem": "rural-doctors",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Mobile Health Clinics and Telehealth Outreach in Thailand: A Focus on Elderly Care and NCDs",
-     "date": "2025-12-01",
-     "source": "Journal of Multidisciplinary Healthcare",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.2147/jmdh.s559594",
-     "cited_by": 6,
      "problem": "rural-doctors",
      "status": "corroborating"
     }
@@ -2455,20 +2695,9 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 384,
+   "new_papers_12m": 374,
    "plan": null,
    "evidence": [
-    {
-     "tier": "research",
-     "title": "Biomagnification of Potentially Toxic Elements and Metal-Based Nanomaterials in Food",
-     "date": "2026-02-18",
-     "source": "Environments",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/environments13020116",
-     "cited_by": 16,
-     "problem": "groundwater",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "Neural network-based prediction of water contamination dynamics in a rapidly developing tropical region",
@@ -2477,6 +2706,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.cscee.2026.101342",
      "cited_by": 18,
+     "problem": "groundwater",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Machine learning uncovers dominant fractions of heavy metal(loid)s in global soils",
+     "date": "2026-01-31",
+     "source": "Communications Earth & Environment",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s43247-026-03221-8",
+     "cited_by": 11,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2581,8 +2821,15 @@
     29,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 72,
+   "indicator": {
+    "indicator": "ER.H2O.FWST.ZS",
+    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
+    "year": 2022,
+    "value": 23.01393518,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
+   },
+   "new_papers_12m": 71,
    "plan": null,
    "evidence": [
     {
