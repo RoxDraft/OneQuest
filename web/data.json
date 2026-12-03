@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-02T18:08+00:00",
+ "generated_at": "2026-12-03T22:06+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-03",
   "2026-11-04",
   "2026-11-05",
   "2026-11-06",
@@ -43,7 +42,8 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 80
+  "corroborating": 70
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 212,
+   "new_papers_12m": 214,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,109 +671,9 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 101551,
+   "new_papers_12m": 103578,
    "plan": null,
    "evidence": [
-    {
-     "tier": "news",
-     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
-     "date": "20261202",
-     "source": "home.nzcity.co.nz",
-     "domain": "home.nzcity.co.nz",
-     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
-     "date": "20261202",
-     "source": "home.nzcity.co.nz",
-     "domain": "home.nzcity.co.nz",
-     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129&fm=psp,tsf",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "The challenges these hopeful parents faced with IVF - 02 - Dec - 2026",
-     "date": "20261202",
-     "source": "home.nzcity.co.nz",
-     "domain": "home.nzcity.co.nz",
-     "doi_or_url": "https://home.nzcity.co.nz/news/article.aspx?id=459129&fm=psp,tst",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "The challenges these hopeful parents faced with IVF",
-     "date": "20261202",
-     "source": "abc.net.au",
-     "domain": "abc.net.au",
-     "doi_or_url": "https://www.abc.net.au/news/2026-12-02/true-cost-of-ivf-for-hopeful-parents/107419968",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "Sofía Gonet ,  La Reini , reveló que le diagnosticaron depresión :  Normalicemos hacernos cargo y pedir ayuda  - La influencer y exparticipante de MasterChef Celebrity contó en TikTok que debió adelantar su regreso desde París tras sufrir severos epi...",
-     "date": "20261201",
-     "source": "elliberal.com.ar",
-     "domain": "elliberal.com.ar",
-     "doi_or_url": "https://www.elliberal.com.ar/nota/99689/2026/12/sofia-gonet-la-reini-revelo-que-le-diagnosticaron-depresion--normalicemos-hacernos-cargo-y-pedir-ayuda",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "What the 67th National Council on Health Means for State Health Commitments in 2027 - Nigeria Health Watch Nigeria Health Watch",
-     "date": "20261201",
-     "source": "nigeriahealthwatch.com",
-     "domain": "nigeriahealthwatch.com",
-     "doi_or_url": "https://nigeriahealthwatch.com/articles/thought-leadership/what-the-67th-national-council-on-health-means-for-states-health-commitments-in-2027/",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "What losing a front tooth taught me about the cost of dental care | Merimbula News Weekly",
-     "date": "20261201",
-     "source": "merimbulanewsweekly.com.au",
-     "domain": "merimbulanewsweekly.com.au",
-     "doi_or_url": "https://www.merimbulanewsweekly.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "What losing a front tooth taught me about the cost of dental care | Milton Ulladulla Times",
-     "date": "20261201",
-     "source": "ulladullatimes.com.au",
-     "domain": "ulladullatimes.com.au",
-     "doi_or_url": "https://www.ulladullatimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "What losing a front tooth taught me about the cost of dental care | Braidwood Times",
-     "date": "20261201",
-     "source": "braidwoodtimes.com.au",
-     "domain": "braidwoodtimes.com.au",
-     "doi_or_url": "https://www.braidwoodtimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "news",
-     "title": "What losing a front tooth taught me about the cost of dental care | The Inverell Times",
-     "date": "20261201",
-     "source": "inverelltimes.com.au",
-     "domain": "inverelltimes.com.au",
-     "doi_or_url": "https://www.inverelltimes.com.au/story/9400972/what-losing-a-front-tooth-taught-me-about-the-cost-of-dental-care/",
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
@@ -787,12 +687,12 @@
     },
     {
      "tier": "research",
-     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
-     "date": "2026-03-30",
-     "source": "Patterns",
+     "title": "Deep Multimodal Learning with Missing Modality: A Survey",
+     "date": "2026-02-01",
+     "source": "Transactions on machine learning research",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 298,
+     "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
+     "cited_by": 299,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -803,7 +703,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 372,
+     "cited_by": 375,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -814,7 +714,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 349,
+     "cited_by": 351,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -825,7 +725,7 @@
      "source": "ACM Computing Surveys",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3773080",
-     "cited_by": 304,
+     "cited_by": 309,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -904,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 1815,
+   "new_papers_12m": 1960,
    "plan": null,
    "evidence": [
     {
@@ -1037,7 +937,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 769,
+   "new_papers_12m": 786,
    "plan": null,
    "evidence": [
     {
@@ -1069,7 +969,18 @@
      "source": "Wiley Interdisciplinary Reviews Energy and Environment",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
-     "cited_by": 18,
+     "cited_by": 19,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Investments in the green transition and their impact on economic growth and competitiveness in the European Union",
+     "date": "2025-12-30",
+     "source": "Oeconomia Copernicana",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.24136/oc.3963",
+     "cited_by": 17,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1081,17 +992,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.63822/qbwx6k02",
      "cited_by": 19,
-     "problem": "sme-credit",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "From Access to Impact: How Digital Financial Inclusion Drives Sustainable Development",
-     "date": "2025-12-02",
-     "source": "Sustainability",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/su172310799",
-     "cited_by": 29,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1170,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 209,
+   "new_papers_12m": 217,
    "plan": null,
    "evidence": [
     {
@@ -1202,7 +1102,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-39034-0",
-     "cited_by": 20,
+     "cited_by": 21,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1303,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 712,
+   "new_papers_12m": 766,
    "plan": null,
    "evidence": [
     {
@@ -1436,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 829,
+   "new_papers_12m": 839,
    "plan": null,
    "evidence": [
     {
@@ -1490,7 +1390,7 @@
      "source": "Telecom",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 40,
+     "cited_by": 41,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1571,7 +1471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 127,
+   "new_papers_12m": 129,
    "plan": {
     "predict": [
      {
@@ -1860,7 +1760,7 @@
      "source": "Toxics",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/toxics14010084",
-     "cited_by": 9,
+     "cited_by": 10,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1972,7 +1872,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 266,
+   "new_papers_12m": 280,
    "plan": {
     "predict": [
      {
@@ -2203,34 +2103,34 @@
     },
     {
      "tier": "research",
-     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
-     "date": "2026-01-05",
-     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "title": "Internationalizing Industrial Policy: How China and the United States Use State Capacity to Secure Critical Minerals for Electric Vehicles",
+     "date": "2026-02-04",
+     "source": "Politics & Society",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1002/wene.70020",
-     "cited_by": 18,
-     "problem": "household-debt",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Renewable energy investments: Exploring the financial landscape through a bibliometric analysis",
-     "date": "2025-12-11",
-     "source": "Investment Management and Financial Innovations",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.21511/imfi.22(4).2025.28",
+     "doi_or_url": "https://doi.org/10.1177/00323292251411593",
      "cited_by": 8,
      "problem": "household-debt",
      "status": "corroborating"
     },
     {
      "tier": "research",
-     "title": "From Access to Impact: How Digital Financial Inclusion Drives Sustainable Development",
-     "date": "2025-12-02",
-     "source": "Sustainability",
+     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
+     "date": "2026-01-05",
+     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/su172310799",
-     "cited_by": 29,
+     "doi_or_url": "https://doi.org/10.1002/wene.70020",
+     "cited_by": 19,
+     "problem": "household-debt",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
+     "date": "2026-01-05",
+     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.5281/zenodo.20286943",
+     "cited_by": 8,
      "problem": "household-debt",
      "status": "corroborating"
     }
@@ -2308,9 +2208,20 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": 52,
+   "new_papers_12m": 54,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "The enforced technical mandate: A multi-layered governance model for deepfake fraud and biometric integrity",
+     "date": "2026-07-17",
+     "source": "Computer law & security review",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.clsr.2026.106376",
+     "cited_by": 4,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Understanding Jamtara cybercriminals: poverty, opportunity, and the rise of organized criminal networks",
@@ -2318,7 +2229,7 @@
      "source": "Humanities and Social Sciences Communications",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1057/s41599-026-07703-0",
-     "cited_by": 4,
+     "cited_by": 5,
      "problem": "online-fraud",
      "status": "corroborating"
     },
@@ -2346,23 +2257,12 @@
     },
     {
      "tier": "research",
-     "title": "The industrialisation of fraud: understanding fraud in a digital era",
-     "date": "2026-02-27",
-     "source": "Legal Studies",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1017/lst.2025.10101",
-     "cited_by": 4,
-     "problem": "online-fraud",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
      "title": "Evolutionary fraud, the global scamming ecosystem and a typology of actors",
      "date": "2026-02-25",
      "source": "International journal of law, crime and justice",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
-     "cited_by": 15,
+     "cited_by": 16,
      "problem": "online-fraud",
      "status": "corroborating"
     }
@@ -2432,15 +2332,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 8082,
+   "indicator": null,
+   "new_papers_12m": 8441,
    "plan": null,
    "evidence": [
     {
@@ -2563,15 +2456,8 @@
     9,
     13
    ],
-   "indicator": {
-    "indicator": "SH.MED.PHYS.ZS",
-    "name": "Physicians (per 1,000 people)",
-    "year": 2021,
-    "value": 0.541,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
-   },
-   "new_papers_12m": 123,
+   "indicator": null,
+   "new_papers_12m": 125,
    "plan": null,
    "evidence": [
     {
@@ -2695,7 +2581,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 374,
+   "new_papers_12m": 378,
    "plan": null,
    "evidence": [
     {
@@ -2829,7 +2715,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
    },
-   "new_papers_12m": 71,
+   "new_papers_12m": 72,
    "plan": null,
    "evidence": [
     {
