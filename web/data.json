@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-03T22:06+00:00",
+ "generated_at": "2026-12-04T11:32+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-04",
   "2026-11-05",
   "2026-11-06",
   "2026-11-07",
@@ -43,7 +42,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 214,
+   "new_papers_12m": 221,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 103578,
+   "new_papers_12m": 105897,
    "plan": null,
    "evidence": [
     {
@@ -681,18 +681,18 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 345,
+     "cited_by": 346,
      "problem": "mental-health",
      "status": "corroborating"
     },
     {
      "tier": "research",
-     "title": "Deep Multimodal Learning with Missing Modality: A Survey",
-     "date": "2026-02-01",
-     "source": "Transactions on machine learning research",
+     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
+     "date": "2026-03-30",
+     "source": "Patterns",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 299,
+     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
+     "cited_by": 301,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +703,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 375,
+     "cited_by": 376,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 351,
+     "cited_by": 352,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 1960,
+   "new_papers_12m": 2130,
    "plan": null,
    "evidence": [
     {
@@ -847,7 +847,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 71,
+     "cited_by": 72,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -858,7 +858,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 54,
+     "cited_by": 55,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -937,7 +937,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 786,
+   "new_papers_12m": 815,
    "plan": null,
    "evidence": [
     {
@@ -958,7 +958,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18020732",
-     "cited_by": 33,
+     "cited_by": 34,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -980,7 +980,7 @@
      "source": "Oeconomia Copernicana",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.24136/oc.3963",
-     "cited_by": 17,
+     "cited_by": 18,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1070,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 217,
+   "new_papers_12m": 231,
    "plan": null,
    "evidence": [
     {
@@ -1113,7 +1113,7 @@
      "source": "RSC Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
-     "cited_by": 26,
+     "cited_by": 27,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1203,20 +1203,9 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 766,
+   "new_papers_12m": 842,
    "plan": null,
    "evidence": [
-    {
-     "tier": "research",
-     "title": "Enabling Flexible, Resilient, and Sustainable Supply Chains through Metaverse Technologies",
-     "date": "2026-04-02",
-     "source": "Global Journal of Flexible Systems Management",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s40171-026-00490-2",
-     "cited_by": 16,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "OM Forum—Supply Chain Management in the AI Era: A Vision Statement from the Operations Management Community",
@@ -1241,23 +1230,34 @@
     },
     {
      "tier": "research",
-     "title": "Adaptive and risk recovery strategies for enhancing supply chain network resilience: a cascading failure perspective",
-     "date": "2026-02-16",
-     "source": "Annals of Operations Research",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s10479-026-07070-8",
-     "cited_by": 16,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
      "title": "AI-Enhanced What-If Scenario Analysis in Supply Chain Digital Twins: A Multi-Objective Trade-Off Perspective on Cost, Resilience, and Carbon Efficiency",
      "date": "2026-01-28",
      "source": "Journal of Computing Innovations and Applications",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.63575/cia.2026.40108",
      "cited_by": 20,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "An Interdisciplinary Framework for the Development of Intelligent Accounting, Automation Systems Integrating: Predictive Risk Analytics and Dynamic Internal Control Mechanisms to Enhance Regulatory Compliance and Fraud Mitigation in High-Risk Economic Sectors",
+     "date": "2026-01-07",
+     "source": "International Journal of Innovative Science and Research Technology (IJISRT)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.38124/ijisrt/25dec1138",
+     "cited_by": 17,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The AI Co-pilot: Navigating Market Turbulence and Charting a Course for Sustainable Advantage",
+     "date": "2025-12-04",
+     "source": "International Journal of Management Science and Application",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.58291/ijmsa.v4i2.442",
+     "cited_by": 17,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     }
@@ -1336,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 839,
+   "new_papers_12m": 860,
    "plan": null,
    "evidence": [
     {
@@ -1390,7 +1390,7 @@
      "source": "Telecom",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 41,
+     "cited_by": 42,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1471,7 +1471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 129,
+   "new_papers_12m": 131,
    "plan": {
     "predict": [
      {
@@ -1872,7 +1872,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 280,
+   "new_papers_12m": 295,
    "plan": {
     "predict": [
      {
@@ -2208,7 +2208,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": 54,
+   "new_papers_12m": 57,
    "plan": null,
    "evidence": [
     {
@@ -2333,7 +2333,7 @@
     30
    ],
    "indicator": null,
-   "new_papers_12m": 8441,
+   "new_papers_12m": 8865,
    "plan": null,
    "evidence": [
     {
@@ -2456,8 +2456,15 @@
     9,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 125,
+   "indicator": {
+    "indicator": "SH.MED.PHYS.ZS",
+    "name": "Physicians (per 1,000 people)",
+    "year": 2021,
+    "value": 0.541,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
+   },
+   "new_papers_12m": 127,
    "plan": null,
    "evidence": [
     {
@@ -2581,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 378,
+   "new_papers_12m": 379,
    "plan": null,
    "evidence": [
     {
@@ -2624,7 +2631,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 51,
+     "cited_by": 52,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2635,7 +2642,7 @@
      "source": "World Water Policy",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wwp2.70055",
-     "cited_by": 26,
+     "cited_by": 27,
      "problem": "groundwater",
      "status": "corroborating"
     }
