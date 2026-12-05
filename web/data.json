@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-04T11:32+00:00",
+ "generated_at": "2026-12-05T04:16+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-05",
   "2026-11-06",
   "2026-11-07",
   "2026-11-08",
@@ -43,7 +42,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "daily_signals": {
   "supply": [
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 105897,
+   "new_papers_12m": 105609,
    "plan": null,
    "evidence": [
     {
@@ -796,15 +796,8 @@
     6,
     5
    ],
-   "indicator": {
-    "indicator": "SL.UEM.1524.ZS",
-    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
-    "year": 2025,
-    "value": 4.531,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
-   },
-   "new_papers_12m": 2130,
+   "indicator": null,
+   "new_papers_12m": 2127,
    "plan": null,
    "evidence": [
     {
@@ -929,15 +922,8 @@
     6,
     6
    ],
-   "indicator": {
-    "indicator": "FB.BNK.CAPA.ZS",
-    "name": "Bank capital to assets ratio (%)",
-    "year": 2024,
-    "value": 11.125634912273,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
-   },
-   "new_papers_12m": 815,
+   "indicator": null,
+   "new_papers_12m": 814,
    "plan": null,
    "evidence": [
     {
@@ -1062,14 +1048,7 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 231,
    "plan": null,
    "evidence": [
@@ -1195,17 +1174,21 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.0776442074561,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": 842,
+   "indicator": null,
+   "new_papers_12m": 839,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Enabling Flexible, Resilient, and Sustainable Supply Chains through Metaverse Technologies",
+     "date": "2026-04-02",
+     "source": "Global Journal of Flexible Systems Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1007/s40171-026-00490-2",
+     "cited_by": 16,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "OM Forum—Supply Chain Management in the AI Era: A Vision Statement from the Operations Management Community",
@@ -1246,17 +1229,6 @@
      "source": "International Journal of Innovative Science and Research Technology (IJISRT)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.38124/ijisrt/25dec1138",
-     "cited_by": 17,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "The AI Co-pilot: Navigating Market Turbulence and Charting a Course for Sustainable Advantage",
-     "date": "2025-12-04",
-     "source": "International Journal of Management Science and Application",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.58291/ijmsa.v4i2.442",
      "cited_by": 17,
      "problem": "semiconductor-skills",
      "status": "corroborating"
@@ -1328,14 +1300,7 @@
     17,
     15
    ],
-   "indicator": {
-    "indicator": "AG.PRD.FOOD.XD",
-    "name": "Food production index (2014-2016 = 100)",
-    "year": 2024,
-    "value": 98.91,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 860,
    "plan": null,
    "evidence": [
@@ -1872,7 +1837,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 295,
+   "new_papers_12m": 294,
    "plan": {
     "predict": [
      {
@@ -2200,14 +2165,7 @@
     2,
     5
    ],
-   "indicator": {
-    "indicator": "IT.NET.USER.ZS",
-    "name": "Individuals using the Internet (% of population)",
-    "year": 2024,
-    "value": 90.86718789,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 57,
    "plan": null,
    "evidence": [
@@ -2332,8 +2290,15 @@
     30,
     30
    ],
-   "indicator": null,
-   "new_papers_12m": 8865,
+   "indicator": {
+    "indicator": "EG.IMP.CONS.ZS",
+    "name": "Energy imports, net (% of energy use)",
+    "year": 2024,
+    "value": 57.2704702560609,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
+   },
+   "new_papers_12m": 8853,
    "plan": null,
    "evidence": [
     {
@@ -2714,14 +2679,7 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 72,
    "plan": null,
    "evidence": [
