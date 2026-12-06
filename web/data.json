@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-05T04:16+00:00",
+ "generated_at": "2026-12-06T03:48+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-06",
   "2026-11-07",
   "2026-11-08",
   "2026-11-09",
@@ -43,7 +42,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "daily_signals": {
   "supply": [
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 105609,
+   "new_papers_12m": 106486,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +681,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 346,
+     "cited_by": 348,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -692,7 +692,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 301,
+     "cited_by": 302,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +703,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 376,
+     "cited_by": 377,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 352,
+     "cited_by": 353,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +725,7 @@
      "source": "ACM Computing Surveys",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3773080",
-     "cited_by": 309,
+     "cited_by": 312,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -797,7 +797,7 @@
     5
    ],
    "indicator": null,
-   "new_papers_12m": 2127,
+   "new_papers_12m": 2161,
    "plan": null,
    "evidence": [
     {
@@ -851,7 +851,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 55,
+     "cited_by": 56,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -922,8 +922,15 @@
     6,
     6
    ],
-   "indicator": null,
-   "new_papers_12m": 814,
+   "indicator": {
+    "indicator": "FB.BNK.CAPA.ZS",
+    "name": "Bank capital to assets ratio (%)",
+    "year": 2024,
+    "value": 11.125634912273,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
+   },
+   "new_papers_12m": 821,
    "plan": null,
    "evidence": [
     {
@@ -972,12 +979,12 @@
     },
     {
      "tier": "research",
-     "title": "Navigating Digital Horizons: A Bibliometric Exploration of Digitalization in Family Businesses and Emerging Research Agendas",
-     "date": "2025-12-05",
-     "source": "Ekopedia Jurnal Ilmiah Ekonomi",
+     "title": "The impact of electricity price shocks triggered by russia’s invasion of Ukraine on inflation in European countries: Insights for public governance",
+     "date": "2025-12-10",
+     "source": "Problems and Perspectives in Management",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.63822/qbwx6k02",
-     "cited_by": 19,
+     "doi_or_url": "https://doi.org/10.21511/ppm.23(4).2025.35",
+     "cited_by": 17,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1048,8 +1055,15 @@
     13,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 231,
+   "indicator": {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy consumption (% of total final energy consumption)",
+    "year": 2021,
+    "value": 19,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
+   },
+   "new_papers_12m": 236,
    "plan": null,
    "evidence": [
     {
@@ -1059,7 +1073,7 @@
      "source": "Political Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.polgeo.2026.103626",
-     "cited_by": 12,
+     "cited_by": 14,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1070,7 +1084,7 @@
      "source": "Economic Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00130095.2026.2630648",
-     "cited_by": 18,
+     "cited_by": 19,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1174,8 +1188,15 @@
     30,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 839,
+   "indicator": {
+    "indicator": "SE.TER.ENRR",
+    "name": "School enrollment, tertiary (% gross)",
+    "year": 2025,
+    "value": 49.0776442074561,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
+   },
+   "new_papers_12m": 853,
    "plan": null,
    "evidence": [
     {
@@ -1207,7 +1228,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
-     "cited_by": 18,
+     "cited_by": 19,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1300,8 +1321,15 @@
     17,
     15
    ],
-   "indicator": null,
-   "new_papers_12m": 860,
+   "indicator": {
+    "indicator": "AG.PRD.FOOD.XD",
+    "name": "Food production index (2014-2016 = 100)",
+    "year": 2024,
+    "value": 98.91,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
+   },
+   "new_papers_12m": 867,
    "plan": null,
    "evidence": [
     {
@@ -1322,7 +1350,7 @@
      "source": "Fermentation",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/fermentation12030147",
-     "cited_by": 13,
+     "cited_by": 14,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1436,7 +1464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 131,
+   "new_papers_12m": 134,
    "plan": {
     "predict": [
      {
@@ -1758,7 +1786,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18010311",
-     "cited_by": 10,
+     "cited_by": 11,
      "problem": "pm25",
      "status": "corroborating"
     }
@@ -1837,7 +1865,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 294,
+   "new_papers_12m": 295,
    "plan": {
     "predict": [
      {
@@ -2165,7 +2193,14 @@
     2,
     5
    ],
-   "indicator": null,
+   "indicator": {
+    "indicator": "IT.NET.USER.ZS",
+    "name": "Individuals using the Internet (% of population)",
+    "year": 2024,
+    "value": 90.86718789,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
+   },
    "new_papers_12m": 57,
    "plan": null,
    "evidence": [
@@ -2298,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 8853,
+   "new_papers_12m": 8991,
    "plan": null,
    "evidence": [
     {
@@ -2553,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 379,
+   "new_papers_12m": 383,
    "plan": null,
    "evidence": [
     {
@@ -2679,8 +2714,15 @@
     29,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 72,
+   "indicator": {
+    "indicator": "ER.H2O.FWST.ZS",
+    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
+    "year": 2022,
+    "value": 23.01393518,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
+   },
+   "new_papers_12m": 74,
    "plan": null,
    "evidence": [
     {
