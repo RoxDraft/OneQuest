@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-06T03:48+00:00",
+ "generated_at": "2026-12-07T04:11+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-07",
   "2026-11-08",
   "2026-11-09",
   "2026-11-10",
@@ -43,7 +42,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 221,
+   "new_papers_12m": 224,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 106486,
+   "new_papers_12m": 107788,
    "plan": null,
    "evidence": [
     {
@@ -681,18 +681,18 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 348,
+     "cited_by": 349,
      "problem": "mental-health",
      "status": "corroborating"
     },
     {
      "tier": "research",
-     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
-     "date": "2026-03-30",
-     "source": "Patterns",
+     "title": "Deep Multimodal Learning with Missing Modality: A Survey",
+     "date": "2026-02-01",
+     "source": "Transactions on machine learning research",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 302,
+     "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
+     "cited_by": 303,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +703,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 377,
+     "cited_by": 381,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 353,
+     "cited_by": 354,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -796,8 +796,15 @@
     6,
     5
    ],
-   "indicator": null,
-   "new_papers_12m": 2161,
+   "indicator": {
+    "indicator": "SL.UEM.1524.ZS",
+    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+    "year": 2025,
+    "value": 4.531,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
+   },
+   "new_papers_12m": 2179,
    "plan": null,
    "evidence": [
     {
@@ -851,7 +858,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 56,
+     "cited_by": 57,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -930,7 +937,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 821,
+   "new_papers_12m": 832,
    "plan": null,
    "evidence": [
     {
@@ -951,7 +958,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18020732",
-     "cited_by": 34,
+     "cited_by": 33,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1063,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 236,
+   "new_papers_12m": 238,
    "plan": null,
    "evidence": [
     {
@@ -1095,7 +1102,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-39034-0",
-     "cited_by": 21,
+     "cited_by": 22,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1196,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 853,
+   "new_papers_12m": 863,
    "plan": null,
    "evidence": [
     {
@@ -1321,15 +1328,8 @@
     17,
     15
    ],
-   "indicator": {
-    "indicator": "AG.PRD.FOOD.XD",
-    "name": "Food production index (2014-2016 = 100)",
-    "year": 2024,
-    "value": 98.91,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
-   },
-   "new_papers_12m": 867,
+   "indicator": null,
+   "new_papers_12m": 887,
    "plan": null,
    "evidence": [
     {
@@ -1372,7 +1372,7 @@
      "source": "Mycosphere",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.5943/mycosphere/16/1/37",
-     "cited_by": 14,
+     "cited_by": 13,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1383,7 +1383,7 @@
      "source": "Telecom",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 42,
+     "cited_by": 44,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1464,7 +1464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 134,
+   "new_papers_12m": 135,
    "plan": {
     "predict": [
      {
@@ -1764,7 +1764,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-35164-7",
-     "cited_by": 11,
+     "cited_by": 12,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1865,7 +1865,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 295,
+   "new_papers_12m": 300,
    "plan": {
     "predict": [
      {
@@ -2118,12 +2118,12 @@
     },
     {
      "tier": "research",
-     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
-     "date": "2026-01-05",
-     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "title": "Renewable energy investments: Exploring the financial landscape through a bibliometric analysis",
+     "date": "2025-12-11",
+     "source": "Investment Management and Financial Innovations",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.5281/zenodo.20286943",
-     "cited_by": 8,
+     "doi_or_url": "https://doi.org/10.21511/imfi.22(4).2025.28",
+     "cited_by": 9,
      "problem": "household-debt",
      "status": "corroborating"
     }
@@ -2333,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 8991,
+   "new_papers_12m": 9144,
    "plan": null,
    "evidence": [
     {
@@ -2464,7 +2464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
    },
-   "new_papers_12m": 127,
+   "new_papers_12m": 129,
    "plan": null,
    "evidence": [
     {
@@ -2588,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 383,
+   "new_papers_12m": 389,
    "plan": null,
    "evidence": [
     {
@@ -2631,7 +2631,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 52,
+     "cited_by": 53,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2722,7 +2722,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
    },
-   "new_papers_12m": 74,
+   "new_papers_12m": 75,
    "plan": null,
    "evidence": [
     {
