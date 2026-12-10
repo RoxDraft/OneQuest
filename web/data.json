@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-09T07:37+00:00",
+ "generated_at": "2026-12-10T11:15+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-10",
   "2026-11-11",
   "2026-11-12",
   "2026-11-13",
@@ -43,7 +42,8 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 70
+  "corroborating": 65
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 233,
+   "new_papers_12m": 237,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 110482,
+   "new_papers_12m": 112640,
    "plan": null,
    "evidence": [
     {
@@ -692,7 +692,18 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 305,
+     "cited_by": 311,
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Holistic evaluation of large language models for medical tasks with MedHELM",
+     "date": "2026-01-20",
+     "source": "Nature Medicine",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
+     "cited_by": 307,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +714,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 385,
+     "cited_by": 387,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,18 +725,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 356,
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies",
-     "date": "2025-12-09",
-     "source": "ACM Computing Surveys",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1145/3773080",
-     "cited_by": 316,
+     "cited_by": 361,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2216,
+   "new_papers_12m": 2244,
    "plan": null,
    "evidence": [
     {
@@ -825,7 +825,7 @@
      "source": "ACM Transactions on Intelligent Systems and Technology",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3841472",
-     "cited_by": 69,
+     "cited_by": 70,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -847,7 +847,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 72,
+     "cited_by": 74,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -858,7 +858,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 57,
+     "cited_by": 58,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -937,9 +937,20 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 863,
+   "new_papers_12m": 884,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Sustainable digitalization of manufacturing supply chains: An integrated framework for resilience, efficiency, and circularity",
+     "date": "2026-04-03",
+     "source": "Cleaner Logistics and Supply Chain",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.clscn.2026.100325",
+     "cited_by": 19,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Macroeconomic and Structural Determinants of Formal Business Entry in ASEAN: Evidence from a Linear Mixed-Effects Model Using World Development Indicators",
@@ -981,17 +992,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.24136/oc.3963",
      "cited_by": 18,
-     "problem": "sme-credit",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "The impact of electricity price shocks triggered by russia’s invasion of Ukraine on inflation in European countries: Insights for public governance",
-     "date": "2025-12-10",
-     "source": "Problems and Perspectives in Management",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.21511/ppm.23(4).2025.35",
-     "cited_by": 17,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1070,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 246,
+   "new_papers_12m": 249,
    "plan": null,
    "evidence": [
     {
@@ -1102,7 +1102,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-39034-0",
-     "cited_by": 22,
+     "cited_by": 23,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1113,7 +1113,7 @@
      "source": "RSC Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
-     "cited_by": 28,
+     "cited_by": 30,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1203,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 879,
+   "new_papers_12m": 895,
    "plan": null,
    "evidence": [
     {
@@ -1213,7 +1213,7 @@
      "source": "Manufacturing & Service Operations Management",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
-     "cited_by": 37,
+     "cited_by": 41,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1224,18 +1224,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
-     "cited_by": 20,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Adaptive and risk recovery strategies for enhancing supply chain network resilience: a cascading failure perspective",
-     "date": "2026-02-16",
-     "source": "Annals of Operations Research",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s10479-026-07070-8",
-     "cited_by": 17,
+     "cited_by": 21,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1258,6 +1247,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3720389",
      "cited_by": 20,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The shift to a more turbulent IB environment, and how MNEs respond to this shift",
+     "date": "2025-12-12",
+     "source": "International Business Review",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.ibusrev.2025.102538",
+     "cited_by": 29,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     }
@@ -1336,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 923,
+   "new_papers_12m": 945,
    "plan": null,
    "evidence": [
     {
@@ -1352,12 +1352,12 @@
     },
     {
      "tier": "research",
-     "title": "Recent Advances in Microalgae Cultivation Systems: Toward Autonomous Architecture",
-     "date": "2026-03-12",
-     "source": "Fermentation",
+     "title": "Controlled irrigation and straw-decomposing microbial inoculant mitigate CH4 emissions and increase rice yield in straw return mollisols of paddy fields",
+     "date": "2026-03-06",
+     "source": "Agricultural Water Management",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/fermentation12030147",
-     "cited_by": 14,
+     "doi_or_url": "https://doi.org/10.1016/j.agwat.2026.110269",
+     "cited_by": 15,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1390,7 +1390,7 @@
      "source": "Telecom",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 44,
+     "cited_by": 46,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1471,7 +1471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 146,
+   "new_papers_12m": null,
    "plan": {
     "predict": [
      {
@@ -1741,63 +1741,7 @@
     "open_quests": 7,
     "done_quests": 3
    },
-   "evidence": [
-    {
-     "tier": "research",
-     "title": "Impact of household air pollution on under 5 mortalities and ARI in sub saharan africa: evidence from demographic and health survey 2010–2020",
-     "date": "2026-02-14",
-     "source": "Scientific Reports",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41598-026-38186-3",
-     "cited_by": 10,
-     "problem": "pm25",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Resourceful utilization of crop residue by smallholder farmers in major grain-producing areas: pathways and countermeasures",
-     "date": "2026-01-12",
-     "source": "Scientific Reports",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41598-026-35164-7",
-     "cited_by": 12,
-     "problem": "pm25",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Air Pollution as a Driver of Forest Dynamics: Patterns, Mechanisms, and Knowledge Gaps",
-     "date": "2026-01-08",
-     "source": "Forests",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/f17010081",
-     "cited_by": 11,
-     "problem": "pm25",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Calcination Optimisation of Corncob Ash for Sustainable Cementitious Applications: A Pathway to Low-Carbon Construction",
-     "date": "2025-12-28",
-     "source": "Sustainability",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/su18010311",
-     "cited_by": 11,
-     "problem": "pm25",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "From source to prediction: Heavy metals toxicity, health risks, detection techniques and AI- enhanced predictive models (2019–2024)",
-     "date": "2025-12-16",
-     "source": "Journal of Hazardous Materials Advances",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.hazadv.2025.100981",
-     "cited_by": 17,
-     "problem": "pm25",
-     "status": "corroborating"
-    }
-   ]
+   "evidence": []
   },
   {
    "id": "household-debt",
@@ -1872,7 +1816,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 310,
+   "new_papers_12m": 320,
    "plan": {
     "predict": [
      {
@@ -2103,6 +2047,17 @@
     },
     {
      "tier": "research",
+     "title": "Motivations and challenges in adopting food security strategies: Insights from rural Indonesia",
+     "date": "2026-01-23",
+     "source": "Social Sciences & Humanities Open",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.ssaho.2026.102497",
+     "cited_by": 12,
+     "problem": "household-debt",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Climate extremes and rural livelihoods: Vulnerability and adaptation of aging farmers in the Philippines",
      "date": "2026-01-13",
      "source": "International Journal of Disaster Risk Reduction",
@@ -2120,17 +2075,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
      "cited_by": 19,
-     "problem": "household-debt",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Renewable energy investments: Exploring the financial landscape through a bibliometric analysis",
-     "date": "2025-12-11",
-     "source": "Investment Management and Financial Innovations",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.21511/imfi.22(4).2025.28",
-     "cited_by": 9,
      "problem": "household-debt",
      "status": "corroborating"
     }
@@ -2240,7 +2184,7 @@
      "source": "Risks",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/risks14040096",
-     "cited_by": 7,
+     "cited_by": 8,
      "problem": "online-fraud",
      "status": "corroborating"
     },
@@ -2340,7 +2284,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 9450,
+   "new_papers_12m": 9701,
    "plan": null,
    "evidence": [
     {
@@ -2394,7 +2338,7 @@
      "source": "Global Research Journal of Natural Science and Technology",
      "domain": "openalex.org",
      "doi_or_url": "https://openalex.org/W7215909001",
-     "cited_by": 89,
+     "cited_by": 90,
      "problem": "energy-security",
      "status": "corroborating"
     }
@@ -2595,7 +2539,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 409,
+   "new_papers_12m": 420,
    "plan": null,
    "evidence": [
     {
@@ -2627,7 +2571,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 54,
+     "cited_by": 56,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2729,7 +2673,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
    },
-   "new_papers_12m": 82,
+   "new_papers_12m": 84,
    "plan": null,
    "evidence": [
     {
@@ -2739,7 +2683,7 @@
      "source": "Food Security",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1007/s12571-026-01670-9",
-     "cited_by": 6,
+     "cited_by": 7,
      "problem": "flood-water",
      "status": "corroborating"
     },
