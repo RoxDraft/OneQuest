@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-11T12:06+00:00",
+ "generated_at": "2026-12-12T12:18+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-12",
   "2026-11-13",
   "2026-11-14",
   "2026-11-15",
@@ -43,7 +42,8 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 60
+  "corroborating": 70
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -319,7 +319,7 @@
     25
    ],
    "indicator": null,
-   "new_papers_12m": 237,
+   "new_papers_12m": 238,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -657,7 +657,7 @@
     23
    ],
    "indicator": null,
-   "new_papers_12m": 112930,
+   "new_papers_12m": 113758,
    "plan": null,
    "evidence": [
     {
@@ -667,7 +667,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 347,
+     "cited_by": 348,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -678,7 +678,7 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 309,
+     "cited_by": 311,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -689,7 +689,7 @@
      "source": "Nature Medicine",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
-     "cited_by": 303,
+     "cited_by": 304,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -700,7 +700,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 383,
+     "cited_by": 385,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -711,7 +711,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 359,
+     "cited_by": 361,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -783,7 +783,7 @@
     5
    ],
    "indicator": null,
-   "new_papers_12m": 2219,
+   "new_papers_12m": 2233,
    "plan": null,
    "evidence": [
     {
@@ -804,7 +804,7 @@
      "source": "ACM Transactions on Intelligent Systems and Technology",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3841472",
-     "cited_by": 69,
+     "cited_by": 70,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -837,7 +837,7 @@
      "source": "Frontiers in Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/frai.2025.1728881",
-     "cited_by": 60,
+     "cited_by": 62,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -909,9 +909,65 @@
     6
    ],
    "indicator": null,
-   "new_papers_12m": null,
+   "new_papers_12m": 893,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Macroeconomic and Structural Determinants of Formal Business Entry in ASEAN: Evidence from a Linear Mixed-Effects Model Using World Development Indicators",
+     "date": "2026-02-16",
+     "source": "Journal of Enterprise Strategy and Management Innovation",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.65166/bh0gx302",
+     "cited_by": 22,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The Application of Artificial Intelligence (AI) in the Implementation of ESG-Oriented Sustainable Development Strategies in the Banking Sector: A Case Study",
+     "date": "2026-01-10",
+     "source": "Sustainability",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/su18020732",
+     "cited_by": 35,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
+     "date": "2026-01-05",
+     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1002/wene.70020",
+     "cited_by": 27,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Impact of ESG Performance on Profitability and Firm Value: Experience of Companies Listed on the Stock Exchange of Thailand",
+     "date": "2026-01-01",
+     "source": "SAGE Open",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/21582440261416260",
+     "cited_by": 24,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Actor collaboration in the implementation of business licensing integrated with the land use framework: Indonesian case study",
+     "date": "2026-01-01",
+     "source": "Urban Governance",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.ugj.2025.10.003",
+     "cited_by": 20,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "battery-recycling",
@@ -979,7 +1035,7 @@
     13
    ],
    "indicator": null,
-   "new_papers_12m": 250,
+   "new_papers_12m": 253,
    "plan": null,
    "evidence": [
     {
@@ -1105,7 +1161,7 @@
     32
    ],
    "indicator": null,
-   "new_papers_12m": 883,
+   "new_papers_12m": 890,
    "plan": null,
    "evidence": [
     {
@@ -1159,7 +1215,7 @@
      "source": "International Business Review",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ibusrev.2025.102538",
-     "cited_by": 29,
+     "cited_by": 30,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     }
@@ -1231,9 +1287,65 @@
     15
    ],
    "indicator": null,
-   "new_papers_12m": null,
+   "new_papers_12m": 966,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Attributional and Consequential Life Cycle Assessments: A Practice-Oriented Framework Integrating System Boundaries and Machine Learning",
+     "date": "2026-04-30",
+     "source": "JOURNAL OF CHEMICAL ENGINEERING OF JAPAN",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1080/00219592.2026.2662789",
+     "cited_by": 19,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Controlled irrigation and straw-decomposing microbial inoculant mitigate CH4 emissions and increase rice yield in straw return mollisols of paddy fields",
+     "date": "2026-03-06",
+     "source": "Agricultural Water Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.agwat.2026.110269",
+     "cited_by": 15,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "PtdIns(3,5)P2 is an endogenous ligand of STING in innate immune signalling",
+     "date": "2026-02-04",
+     "source": "Nature",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
+     "cited_by": 29,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Sustainable green extraction approaches for herbal phytochemicals supporting environmentally friendly and climate responsive product development",
+     "date": "2026-02-01",
+     "source": "Sustainable Chemistry for Climate Action",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.scca.2026.100184",
+     "cited_by": 24,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Harvest-Now, Decrypt-Later: A Temporal Cybersecurity Risk in the Quantum Transition",
+     "date": "2025-12-18",
+     "source": "Telecom",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/telecom6040100",
+     "cited_by": 46,
+     "problem": "food-loss",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "pm25",
@@ -1303,7 +1415,7 @@
     12
    ],
    "indicator": null,
-   "new_papers_12m": 151,
+   "new_papers_12m": 152,
    "plan": {
     "predict": [
      {
@@ -1697,7 +1809,7 @@
     8
    ],
    "indicator": null,
-   "new_papers_12m": 325,
+   "new_papers_12m": 321,
    "plan": {
     "predict": [
      {
@@ -2026,28 +2138,17 @@
     5
    ],
    "indicator": null,
-   "new_papers_12m": 59,
+   "new_papers_12m": 62,
    "plan": null,
    "evidence": [
     {
      "tier": "research",
-     "title": "The enforced technical mandate: A multi-layered governance model for deepfake fraud and biometric integrity",
-     "date": "2026-07-17",
-     "source": "Computer law & security review",
+     "title": "India’s Call-Center Frauds: A Neocolonial Perspective on Organized Crime",
+     "date": "2026-06-26",
+     "source": "Journal of White Collar and Corporate Crime",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.clsr.2026.106376",
-     "cited_by": 4,
-     "problem": "online-fraud",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Understanding Jamtara cybercriminals: poverty, opportunity, and the rise of organized criminal networks",
-     "date": "2026-05-23",
-     "source": "Humanities and Social Sciences Communications",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1057/s41599-026-07703-0",
-     "cited_by": 5,
+     "doi_or_url": "https://doi.org/10.1177/2631309x261463252",
+     "cited_by": 6,
      "problem": "online-fraud",
      "status": "corroborating"
     },
@@ -2081,6 +2182,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
      "cited_by": 16,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "A scoping review of online romance scams: Conceptual construction and comparative analysis",
+     "date": "2026-01-23",
+     "source": "International Review of Victimology",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/02697580251414141",
+     "cited_by": 14,
      "problem": "online-fraud",
      "status": "corroborating"
     }
@@ -2150,15 +2262,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 9730,
+   "indicator": null,
+   "new_papers_12m": 9834,
    "plan": null,
    "evidence": [
     {
@@ -2282,7 +2387,7 @@
     13
    ],
    "indicator": null,
-   "new_papers_12m": 129,
+   "new_papers_12m": 128,
    "plan": null,
    "evidence": [
     {
@@ -2406,7 +2511,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 423,
+   "new_papers_12m": 429,
    "plan": null,
    "evidence": [
     {
@@ -2427,7 +2532,7 @@
      "source": "Agriculture",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/agriculture16030309",
-     "cited_by": 21,
+     "cited_by": 22,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2438,7 +2543,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 57,
+     "cited_by": 59,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2449,7 +2554,7 @@
      "source": "World Water Policy",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wwp2.70055",
-     "cited_by": 27,
+     "cited_by": 28,
      "problem": "groundwater",
      "status": "corroborating"
     },
