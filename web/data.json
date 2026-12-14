@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-13T10:00+00:00",
+ "generated_at": "2026-12-14T10:39+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-14",
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
@@ -43,7 +42,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "daily_signals": {
   "supply": [
@@ -144,7 +144,7 @@
   ]
  },
  "evidence_status": {
-  "corroborating": 35
+  "corroborating": 70
  },
  "new_evidence_today": 0,
  "patterns": {
@@ -318,8 +318,15 @@
     21,
     25
    ],
-   "indicator": null,
-   "new_papers_12m": null,
+   "indicator": {
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "name": "Population ages 65 and above (% of total population)",
+    "year": 2025,
+    "value": 16.017421033045,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
+   },
+   "new_papers_12m": 243,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -534,7 +541,63 @@
     "open_quests": 2,
     "done_quests": 6
    },
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care CSCW032",
+     "date": "2026-04-30",
+     "source": "Proceedings of the ACM on Human-Computer Interaction",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1145/3788068",
+     "cited_by": 8,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Islamic Approaches to Healing: Culturally Grounded Mental Health and Psychosocial Support in Post-Conflict Aceh and Beyond",
+     "date": "2026-04-26",
+     "source": "Psikoislamedia Jurnal Psikologi",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.22373/psikoislamedia.v11i1.34096",
+     "cited_by": 6,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Exploring barriers and facilitators in primary oral health services: step towards Universal Health Coverage",
+     "date": "2026-02-02",
+     "source": "BMC Health Services Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1186/s12913-026-14140-x",
+     "cited_by": 6,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Economic burden of dengue in Puerto Rico, 2010–2023",
+     "date": "2026-01-27",
+     "source": "Infectious Diseases of Poverty",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1186/s40249-026-01412-1",
+     "cited_by": 7,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The anthropomorphization of AI and the concept of Buddhist compassion in human-machine interaction",
+     "date": "2026-01-14",
+     "source": "Frontiers in Psychology",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3389/fpsyg.2025.1583565",
+     "cited_by": 8,
+     "problem": "elder-care",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "mental-health",
@@ -608,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 114358,
+   "new_papers_12m": 114607,
    "plan": null,
    "evidence": [
     {
@@ -662,7 +725,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 362,
+     "cited_by": 363,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -741,9 +804,65 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": null,
+   "new_papers_12m": 2244,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "“Generate” the Future of Work Through AI: Empirical Evidence from Online Labor Markets",
+     "date": "2026-11-18",
+     "source": "Information Systems Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1287/isre.2023.0461",
+     "cited_by": 68,
+     "problem": "ai-jobs",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "A Survey on Human–AI Collaboration with Large Foundation Models",
+     "date": "2026-09-29",
+     "source": "ACM Transactions on Intelligent Systems and Technology",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1145/3841472",
+     "cited_by": 70,
+     "problem": "ai-jobs",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Distributional Policy Evaluation for Heterogeneous Treatment Effects, Social Equity and Climate-Transition Governance",
+     "date": "2026-07-24",
+     "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.62311/nesx/rp4jy-30072026",
+     "cited_by": 133,
+     "problem": "ai-jobs",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "What is ethical: AIHED driving humans or Human-Driven AIHED? A conceptual framework enabling the ‘ethos’ of AI-driven higher education",
+     "date": "2026-05-19",
+     "source": "Journal of Experimental & Theoretical Artificial Intelligence",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
+     "cited_by": 75,
+     "problem": "ai-jobs",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "AI Agents in Finance and Fintech: A Scientific Review of Agent-Based Systems, Applications, and Future Horizons",
+     "date": "2026-01-01",
+     "source": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
+     "cited_by": 42,
+     "problem": "ai-jobs",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "sme-credit",
@@ -811,9 +930,65 @@
     6
    ],
    "indicator": null,
-   "new_papers_12m": null,
+   "new_papers_12m": 902,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Macroeconomic and Structural Determinants of Formal Business Entry in ASEAN: Evidence from a Linear Mixed-Effects Model Using World Development Indicators",
+     "date": "2026-02-16",
+     "source": "Journal of Enterprise Strategy and Management Innovation",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.65166/bh0gx302",
+     "cited_by": 22,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The Application of Artificial Intelligence (AI) in the Implementation of ESG-Oriented Sustainable Development Strategies in the Banking Sector: A Case Study",
+     "date": "2026-01-10",
+     "source": "Sustainability",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/su18020732",
+     "cited_by": 35,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Bridging the Energy Gap in ASEAN: Scaling Green Finance and Carbon Markets for a Sustainable Transition",
+     "date": "2026-01-05",
+     "source": "Wiley Interdisciplinary Reviews Energy and Environment",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1002/wene.70020",
+     "cited_by": 27,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Impact of ESG Performance on Profitability and Firm Value: Experience of Companies Listed on the Stock Exchange of Thailand",
+     "date": "2026-01-01",
+     "source": "SAGE Open",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/21582440261416260",
+     "cited_by": 25,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Relationship between GDP, FDI, renewable energy, trade openness, innovation, and CO2 in Slovakia: New insights from ARDL methodology",
+     "date": "2025-12-23",
+     "source": "Environmental and Sustainability Indicators",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.indic.2025.101102",
+     "cited_by": 26,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "battery-recycling",
@@ -898,7 +1073,7 @@
      "source": "Political Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.polgeo.2026.103626",
-     "cited_by": 15,
+     "cited_by": 16,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1013,17 +1188,66 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.0776442074561,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": null,
+   "indicator": null,
+   "new_papers_12m": 894,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "OM Forum—Supply Chain Management in the AI Era: A Vision Statement from the Operations Management Community",
+     "date": "2026-03-26",
+     "source": "Manufacturing & Service Operations Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
+     "cited_by": 41,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Clinical-grade autonomous cytopathology through whole-slide edge tomography",
+     "date": "2026-02-18",
+     "source": "Nature",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
+     "cited_by": 21,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "AI-Enhanced What-If Scenario Analysis in Supply Chain Digital Twins: A Multi-Objective Trade-Off Perspective on Cost, Resilience, and Carbon Efficiency",
+     "date": "2026-01-28",
+     "source": "Journal of Computing Innovations and Applications",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.63575/cia.2026.40108",
+     "cited_by": 20,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "An Interdisciplinary Framework for the Development of Intelligent Accounting, Automation Systems Integrating: Predictive Risk Analytics and Dynamic Internal Control Mechanisms to Enhance Regulatory Compliance and Fraud Mitigation in High-Risk Economic Sectors",
+     "date": "2026-01-07",
+     "source": "International Journal of Innovative Science and Research Technology (IJISRT)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.38124/ijisrt/25dec1138",
+     "cited_by": 18,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Assessing Green Public Supply Chains Resilience Under Carbon Neutrality Goals: A Multi-Agent Reinforcement Learning Framework",
+     "date": "2026-01-01",
+     "source": "IEEE Access",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1109/access.2026.3720389",
+     "cited_by": 20,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "food-loss",
@@ -1098,9 +1322,65 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": null,
+   "new_papers_12m": 970,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Attributional and Consequential Life Cycle Assessments: A Practice-Oriented Framework Integrating System Boundaries and Machine Learning",
+     "date": "2026-04-30",
+     "source": "JOURNAL OF CHEMICAL ENGINEERING OF JAPAN",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1080/00219592.2026.2662789",
+     "cited_by": 19,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Controlled irrigation and straw-decomposing microbial inoculant mitigate CH4 emissions and increase rice yield in straw return mollisols of paddy fields",
+     "date": "2026-03-06",
+     "source": "Agricultural Water Management",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.agwat.2026.110269",
+     "cited_by": 15,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "PtdIns(3,5)P2 is an endogenous ligand of STING in innate immune signalling",
+     "date": "2026-02-04",
+     "source": "Nature",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
+     "cited_by": 29,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Sustainable green extraction approaches for herbal phytochemicals supporting environmentally friendly and climate responsive product development",
+     "date": "2026-02-01",
+     "source": "Sustainable Chemistry for Climate Action",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.scca.2026.100184",
+     "cited_by": 24,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Harvest-Now, Decrypt-Later: A Temporal Cybersecurity Risk in the Quantum Transition",
+     "date": "2025-12-18",
+     "source": "Telecom",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/telecom6040100",
+     "cited_by": 46,
+     "problem": "food-loss",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "pm25",
@@ -1177,7 +1457,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 152,
+   "new_papers_12m": 153,
    "plan": {
     "predict": [
      {
@@ -1578,7 +1858,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 320,
+   "new_papers_12m": 319,
    "plan": {
     "predict": [
      {
@@ -1914,9 +2194,65 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": null,
+   "new_papers_12m": 63,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "India’s Call-Center Frauds: A Neocolonial Perspective on Organized Crime",
+     "date": "2026-06-26",
+     "source": "Journal of White Collar and Corporate Crime",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/2631309x261463252",
+     "cited_by": 6,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Regulating the Crypto-Laundering Chain: A Comparative Study of Scam Compounds and Money Mule Mechanisms Within Criminal Networks",
+     "date": "2026-04-21",
+     "source": "Risks",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/risks14040096",
+     "cited_by": 8,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "‘Funds Left Delaware in the Morning’: Online Fraud Networks and Money Laundering Operations",
+     "date": "2026-04-16",
+     "source": "International Criminal Justice Review",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/10575677261416902",
+     "cited_by": 8,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Evolutionary fraud, the global scamming ecosystem and a typology of actors",
+     "date": "2026-02-25",
+     "source": "International journal of law, crime and justice",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
+     "cited_by": 16,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "A scoping review of online romance scams: Conceptual construction and comparative analysis",
+     "date": "2026-01-23",
+     "source": "International Review of Victimology",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/02697580251414141",
+     "cited_by": 14,
+     "problem": "online-fraud",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "energy-security",
@@ -1990,9 +2326,65 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": null,
+   "new_papers_12m": 9945,
    "plan": null,
-   "evidence": []
+   "evidence": [
+    {
+     "tier": "research",
+     "title": "Quantum Topological Autonomous Decision Ecosystems for Geoeconomic Risk, Climate, Energy Markets, Smart Cities and Resilient Global Infrastructure",
+     "date": "2026-08-28",
+     "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.62311/nesx/rp1ag-30082026",
+     "cited_by": 95,
+     "problem": "energy-security",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Physics-Informed Reinforcement Learning for Financial Markets, Deep Hedging and Systemic-Risk-Constrained Portfolio Optimization",
+     "date": "2026-07-25",
+     "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.62311/nesx/rp5jy-30072026",
+     "cited_by": 76,
+     "problem": "energy-security",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The global transmission of U.S. monetary policy",
+     "date": "2026-04-03",
+     "source": "Journal of International Economics",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.jinteco.2026.104259",
+     "cited_by": 153,
+     "problem": "energy-security",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "AI-Driven Trade Analytics for Evaluating Free Trade Agreement Outcomes and Industrial Competitiveness",
+     "date": "2026-01-30",
+     "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.62311/nesx/rp-j32026",
+     "cited_by": 72,
+     "problem": "energy-security",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Eco-Friendly Management of Insect Pests and Plant Diseases Using Botanical Extracts",
+     "date": "2026-01-02",
+     "source": "Global Research Journal of Natural Science and Technology",
+     "domain": "openalex.org",
+     "doi_or_url": "https://openalex.org/W7215909001",
+     "cited_by": 90,
+     "problem": "energy-security",
+     "status": "corroborating"
+    }
+   ]
   },
   {
    "id": "rural-doctors",
@@ -2189,7 +2581,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 431,
+   "new_papers_12m": 438,
    "plan": null,
    "evidence": [
     {
@@ -2323,20 +2715,9 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
    },
-   "new_papers_12m": 84,
+   "new_papers_12m": 86,
    "plan": null,
    "evidence": [
-    {
-     "tier": "research",
-     "title": "Projected Reorganization of Euro-Mediterranean Bioclimates under Climate Change: Evidence from CMIP6 Multi-model Ensemble",
-     "date": "2026-03-27",
-     "source": "Earth Systems and Environment",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1007/s41748-026-01145-z",
-     "cited_by": 5,
-     "problem": "flood-water",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "Weathering the storm: impacts of extreme climate events on food security in Southeast Asia and pathways to resilience",
@@ -2366,6 +2747,17 @@
      "source": "Contesti Città territori progetti",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.36253/contest-16564",
+     "cited_by": 6,
+     "problem": "flood-water",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Remote sensing-based rice stress and health assessment: current and future perspectives",
+     "date": "2026-01-19",
+     "source": "International Journal of Remote Sensing",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1080/01431161.2026.2612851",
      "cited_by": 6,
      "problem": "flood-water",
      "status": "corroborating"
