@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-14T10:39+00:00",
+ "generated_at": "2026-12-15T16:39+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-15",
   "2026-11-16",
   "2026-11-17",
   "2026-11-18",
@@ -43,7 +42,8 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 243,
+   "new_papers_12m": 245,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 114607,
+   "new_papers_12m": 114180,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +681,18 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 350,
+     "cited_by": 352,
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
+     "date": "2026-03-30",
+     "source": "Patterns",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
+     "cited_by": 303,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -692,18 +703,7 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 311,
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Holistic evaluation of large language models for medical tasks with MedHELM",
-     "date": "2026-01-20",
-     "source": "Nature Medicine",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
-     "cited_by": 304,
+     "cited_by": 312,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 385,
+     "cited_by": 388,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +725,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 363,
+     "cited_by": 365,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2244,
+   "new_papers_12m": 2249,
    "plan": null,
    "evidence": [
     {
@@ -855,7 +855,7 @@
      "tier": "research",
      "title": "AI Agents in Finance and Fintech: A Scientific Review of Agent-Based Systems, Applications, and Future Horizons",
      "date": "2026-01-01",
-     "source": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "source": "Computers, Materials & Continua",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
      "cited_by": 42,
@@ -930,7 +930,7 @@
     6
    ],
    "indicator": null,
-   "new_papers_12m": 902,
+   "new_papers_12m": 912,
    "plan": null,
    "evidence": [
     {
@@ -962,7 +962,7 @@
      "source": "Wiley Interdisciplinary Reviews Energy and Environment",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
-     "cited_by": 27,
+     "cited_by": 28,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1063,7 +1063,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 254,
+   "new_papers_12m": 256,
    "plan": null,
    "evidence": [
     {
@@ -1188,8 +1188,15 @@
     30,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 894,
+   "indicator": {
+    "indicator": "SE.TER.ENRR",
+    "name": "School enrollment, tertiary (% gross)",
+    "year": 2025,
+    "value": 49.0776442074561,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
+   },
+   "new_papers_12m": 900,
    "plan": null,
    "evidence": [
     {
@@ -1322,7 +1329,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 970,
+   "new_papers_12m": 974,
    "plan": null,
    "evidence": [
     {
@@ -1343,7 +1350,7 @@
      "source": "Agricultural Water Management",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.agwat.2026.110269",
-     "cited_by": 15,
+     "cited_by": 16,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1354,7 +1361,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
-     "cited_by": 29,
+     "cited_by": 30,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1457,7 +1464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 153,
+   "new_papers_12m": 155,
    "plan": {
     "predict": [
      {
@@ -1858,7 +1865,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 319,
+   "new_papers_12m": 320,
    "plan": {
     "predict": [
      {
@@ -2094,7 +2101,7 @@
      "source": "Social Sciences & Humanities Open",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ssaho.2026.102497",
-     "cited_by": 12,
+     "cited_by": 13,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2116,7 +2123,7 @@
      "source": "Wiley Interdisciplinary Reviews Energy and Environment",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
-     "cited_by": 27,
+     "cited_by": 28,
      "problem": "household-debt",
      "status": "corroborating"
     }
@@ -2326,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 9945,
+   "new_papers_12m": 9986,
    "plan": null,
    "evidence": [
     {
@@ -2581,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 438,
+   "new_papers_12m": 441,
    "plan": null,
    "evidence": [
     {
@@ -2619,23 +2626,23 @@
     },
     {
      "tier": "research",
+     "title": "Coupled pollution and water scarcity heighten ecological degradation and social vulnerability in global dryland rivers",
+     "date": "2026-01-08",
+     "source": "Environmental Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.envres.2026.123708",
+     "cited_by": 18,
+     "problem": "groundwater",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Navigating Water Scarcity for Global Climate Change and Ramifications",
      "date": "2025-12-20",
      "source": "World Water Policy",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wwp2.70055",
      "cited_by": 28,
-     "problem": "groundwater",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "From source to prediction: Heavy metals toxicity, health risks, detection techniques and AI- enhanced predictive models (2019–2024)",
-     "date": "2025-12-16",
-     "source": "Journal of Hazardous Materials Advances",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.hazadv.2025.100981",
-     "cited_by": 17,
      "problem": "groundwater",
      "status": "corroborating"
     }
@@ -2715,7 +2722,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
    },
-   "new_papers_12m": 86,
+   "new_papers_12m": 88,
    "plan": null,
    "evidence": [
     {
