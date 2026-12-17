@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-16T10:11+00:00",
+ "generated_at": "2026-12-17T03:15+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-17",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
@@ -43,7 +42,8 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "daily_signals": {
   "supply": [
@@ -318,14 +318,7 @@
     21,
     25
    ],
-   "indicator": {
-    "indicator": "SP.POP.65UP.TO.ZS",
-    "name": "Population ages 65 and above (% of total population)",
-    "year": 2025,
-    "value": 16.017421033045,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 246,
    "plan": {
     "labor": {
@@ -663,15 +656,8 @@
     20,
     23
    ],
-   "indicator": {
-    "indicator": "SH.STA.SUIC.P5",
-    "name": "Suicide mortality rate (per 100,000 population)",
-    "year": 2021,
-    "value": 16.59,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
-   },
-   "new_papers_12m": 114386,
+   "indicator": null,
+   "new_papers_12m": 114086,
    "plan": null,
    "evidence": [
     {
@@ -796,15 +782,8 @@
     6,
     5
    ],
-   "indicator": {
-    "indicator": "SL.UEM.1524.ZS",
-    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
-    "year": 2025,
-    "value": 4.531,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
-   },
-   "new_papers_12m": 2252,
+   "indicator": null,
+   "new_papers_12m": 2246,
    "plan": null,
    "evidence": [
     {
@@ -929,15 +908,8 @@
     6,
     6
    ],
-   "indicator": {
-    "indicator": "FB.BNK.CAPA.ZS",
-    "name": "Bank capital to assets ratio (%)",
-    "year": 2024,
-    "value": 11.125634912273,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
-   },
-   "new_papers_12m": 920,
+   "indicator": null,
+   "new_papers_12m": 915,
    "plan": null,
    "evidence": [
     {
@@ -1062,15 +1034,8 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
-   "new_papers_12m": 259,
+   "indicator": null,
+   "new_papers_12m": 258,
    "plan": null,
    "evidence": [
     {
@@ -1195,15 +1160,8 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.0776442074561,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": 907,
+   "indicator": null,
+   "new_papers_12m": 904,
    "plan": null,
    "evidence": [
     {
@@ -1328,15 +1286,8 @@
     17,
     15
    ],
-   "indicator": {
-    "indicator": "AG.PRD.FOOD.XD",
-    "name": "Food production index (2014-2016 = 100)",
-    "year": 2024,
-    "value": 98.91,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
-   },
-   "new_papers_12m": 986,
+   "indicator": null,
+   "new_papers_12m": 984,
    "plan": null,
    "evidence": [
     {
@@ -1463,15 +1414,8 @@
     12,
     12
    ],
-   "indicator": {
-    "indicator": "EN.ATM.PM25.MC.M3",
-    "name": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
-    "year": 2023,
-    "value": 23.4870743016258,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
-   },
-   "new_papers_12m": 155,
+   "indicator": null,
+   "new_papers_12m": 154,
    "plan": {
     "predict": [
      {
@@ -1788,12 +1732,12 @@
     },
     {
      "tier": "research",
-     "title": "From source to prediction: Heavy metals toxicity, health risks, detection techniques and AI- enhanced predictive models (2019–2024)",
-     "date": "2025-12-16",
-     "source": "Journal of Hazardous Materials Advances",
+     "title": "Calcination Optimisation of Corncob Ash for Sustainable Cementitious Applications: A Pathway to Low-Carbon Construction",
+     "date": "2025-12-28",
+     "source": "Sustainability",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.hazadv.2025.100981",
-     "cited_by": 17,
+     "doi_or_url": "https://doi.org/10.3390/su18010311",
+     "cited_by": 11,
      "problem": "pm25",
      "status": "corroborating"
     }
@@ -1864,14 +1808,7 @@
     4,
     8
    ],
-   "indicator": {
-    "indicator": "FS.AST.PRVT.GD.ZS",
-    "name": "Domestic credit to private sector (% of GDP)",
-    "year": 2025,
-    "value": 143.080092396055,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 323,
    "plan": {
     "predict": [
@@ -2200,14 +2137,7 @@
     2,
     5
    ],
-   "indicator": {
-    "indicator": "IT.NET.USER.ZS",
-    "name": "Individuals using the Internet (% of population)",
-    "year": 2024,
-    "value": 90.86718789,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 65,
    "plan": null,
    "evidence": [
@@ -2332,15 +2262,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 10030,
+   "indicator": null,
+   "new_papers_12m": 10011,
    "plan": null,
    "evidence": [
     {
@@ -2463,14 +2386,7 @@
     9,
     13
    ],
-   "indicator": {
-    "indicator": "SH.MED.PHYS.ZS",
-    "name": "Physicians (per 1,000 people)",
-    "year": 2021,
-    "value": 0.541,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 130,
    "plan": null,
    "evidence": [
@@ -2595,7 +2511,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 445,
+   "new_papers_12m": 444,
    "plan": null,
    "evidence": [
     {
@@ -2721,15 +2637,8 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
-   "new_papers_12m": 89,
+   "indicator": null,
+   "new_papers_12m": 87,
    "plan": null,
    "evidence": [
     {
