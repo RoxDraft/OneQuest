@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-17T03:15+00:00",
+ "generated_at": "2026-12-18T02:04+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-18",
   "2026-11-19",
   "2026-11-20",
   "2026-11-21",
@@ -43,7 +42,8 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "daily_signals": {
   "supply": [
@@ -318,8 +318,15 @@
     21,
     25
    ],
-   "indicator": null,
-   "new_papers_12m": 246,
+   "indicator": {
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "name": "Population ages 65 and above (% of total population)",
+    "year": 2025,
+    "value": 16.017421033045,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
+   },
+   "new_papers_12m": 248,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -550,7 +557,7 @@
      "tier": "research",
      "title": "Islamic Approaches to Healing: Culturally Grounded Mental Health and Psychosocial Support in Post-Conflict Aceh and Beyond",
      "date": "2026-04-26",
-     "source": "Psikoislamedia Jurnal Psikologi",
+     "source": "Psikoislamedia: Jurnal Psikologi",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.22373/psikoislamedia.v11i1.34096",
      "cited_by": 6,
@@ -656,10 +663,28 @@
     20,
     23
    ],
-   "indicator": null,
-   "new_papers_12m": 114086,
+   "indicator": {
+    "indicator": "SH.STA.SUIC.P5",
+    "name": "Suicide mortality rate (per 100,000 population)",
+    "year": 2021,
+    "value": 16.59,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
+   },
+   "new_papers_12m": 114324,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "2026 ESC Guidelines for the management of heart failure",
+     "date": "2026-08-28",
+     "source": "European Heart Journal",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1093/eurheartj/ehag100",
+     "cited_by": 311,
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
@@ -673,23 +698,12 @@
     },
     {
      "tier": "research",
-     "title": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
-     "date": "2026-03-30",
-     "source": "Patterns",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 305,
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
      "title": "Deep Multimodal Learning with Missing Modality: A Survey",
      "date": "2026-02-01",
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 314,
+     "cited_by": 316,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -700,7 +714,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 388,
+     "cited_by": 389,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -782,8 +796,15 @@
     6,
     5
    ],
-   "indicator": null,
-   "new_papers_12m": 2246,
+   "indicator": {
+    "indicator": "SL.UEM.1524.ZS",
+    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+    "year": 2025,
+    "value": 4.531,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
+   },
+   "new_papers_12m": 2250,
    "plan": null,
    "evidence": [
     {
@@ -793,7 +814,7 @@
      "source": "Information Systems Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1287/isre.2023.0461",
-     "cited_by": 68,
+     "cited_by": 69,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -837,7 +858,7 @@
      "source": "Computers, Materials & Continua",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
-     "cited_by": 43,
+     "cited_by": 44,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -908,8 +929,15 @@
     6,
     6
    ],
-   "indicator": null,
-   "new_papers_12m": 915,
+   "indicator": {
+    "indicator": "FB.BNK.CAPA.ZS",
+    "name": "Bank capital to assets ratio (%)",
+    "year": 2024,
+    "value": 11.125634912273,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
+   },
+   "new_papers_12m": 921,
    "plan": null,
    "evidence": [
     {
@@ -952,7 +980,7 @@
      "source": "SAGE Open",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1177/21582440261416260",
-     "cited_by": 25,
+     "cited_by": 26,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -963,7 +991,7 @@
      "source": "Environmental and Sustainability Indicators",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.indic.2025.101102",
-     "cited_by": 26,
+     "cited_by": 27,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1034,8 +1062,15 @@
     13,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 258,
+   "indicator": {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy consumption (% of total final energy consumption)",
+    "year": 2021,
+    "value": 19,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
+   },
+   "new_papers_12m": 259,
    "plan": null,
    "evidence": [
     {
@@ -1078,7 +1113,7 @@
      "source": "RSC Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
-     "cited_by": 30,
+     "cited_by": 31,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1160,8 +1195,15 @@
     30,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 904,
+   "indicator": {
+    "indicator": "SE.TER.ENRR",
+    "name": "School enrollment, tertiary (% gross)",
+    "year": 2025,
+    "value": 49.91521506,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
+   },
+   "new_papers_12m": 903,
    "plan": null,
    "evidence": [
     {
@@ -1171,7 +1213,7 @@
      "source": "JOURNAL OF ACCOUNTING AND FINANCIAL MANAGEMENT",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.56201/jafm.vol.8.no8.2022.p.139.178",
-     "cited_by": 18,
+     "cited_by": 25,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1182,7 +1224,7 @@
      "source": "Manufacturing & Service Operations Management",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
-     "cited_by": 41,
+     "cited_by": 42,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1193,7 +1235,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10094-y",
-     "cited_by": 21,
+     "cited_by": 22,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1215,7 +1257,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3720389",
-     "cited_by": 20,
+     "cited_by": 21,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     }
@@ -1286,8 +1328,15 @@
     17,
     15
    ],
-   "indicator": null,
-   "new_papers_12m": 984,
+   "indicator": {
+    "indicator": "AG.PRD.FOOD.XD",
+    "name": "Food production index (2014-2016 = 100)",
+    "year": 2024,
+    "value": 98.91,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
+   },
+   "new_papers_12m": 993,
    "plan": null,
    "evidence": [
     {
@@ -1319,7 +1368,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
-     "cited_by": 30,
+     "cited_by": 31,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1414,8 +1463,15 @@
     12,
     12
    ],
-   "indicator": null,
-   "new_papers_12m": 154,
+   "indicator": {
+    "indicator": "EN.ATM.PM25.MC.M3",
+    "name": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
+    "year": 2023,
+    "value": 23.4870743016258,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
+   },
+   "new_papers_12m": 155,
    "plan": {
     "predict": [
      {
@@ -1808,7 +1864,14 @@
     4,
     8
    ],
-   "indicator": null,
+   "indicator": {
+    "indicator": "FS.AST.PRVT.GD.ZS",
+    "name": "Domestic credit to private sector (% of GDP)",
+    "year": 2025,
+    "value": 143.080092396055,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
+   },
    "new_papers_12m": 323,
    "plan": {
     "predict": [
@@ -2034,7 +2097,7 @@
      "source": "Review of Managerial Science",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1007/s11846-026-00992-4",
-     "cited_by": 19,
+     "cited_by": 18,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2137,7 +2200,14 @@
     2,
     5
    ],
-   "indicator": null,
+   "indicator": {
+    "indicator": "IT.NET.USER.ZS",
+    "name": "Individuals using the Internet (% of population)",
+    "year": 2025,
+    "value": 92.2589385,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
+   },
    "new_papers_12m": 65,
    "plan": null,
    "evidence": [
@@ -2262,8 +2332,15 @@
     30,
     30
    ],
-   "indicator": null,
-   "new_papers_12m": 10011,
+   "indicator": {
+    "indicator": "EG.IMP.CONS.ZS",
+    "name": "Energy imports, net (% of energy use)",
+    "year": 2024,
+    "value": 57.2704702560609,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
+   },
+   "new_papers_12m": 10061,
    "plan": null,
    "evidence": [
     {
@@ -2387,9 +2464,20 @@
     13
    ],
    "indicator": null,
-   "new_papers_12m": 130,
+   "new_papers_12m": 131,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Effectiveness of a Telehealth Intervention on Functional Status, Anxiety, Depression, and Rehospitalization Among Older Adults Undergoing Coronary Artery Bypass Grafting: Randomized Controlled Trial",
+     "date": "2026-05-07",
+     "source": "JMIR Cardio",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.2196/81777",
+     "cited_by": 5,
+     "problem": "rural-doctors",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care CSCW032",
@@ -2419,17 +2507,6 @@
      "source": "Aerobiology",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/aerobiology4010005",
-     "cited_by": 6,
-     "problem": "rural-doctors",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Exploring the Icarus Paradox in Indonesia's Specialist Medical Education System Using the Public Perspective From Online Media: Convergent Mixed Methods Study",
-     "date": "2026-01-26",
-     "source": "JMIR Medical Education",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.2196/60452",
      "cited_by": 6,
      "problem": "rural-doctors",
      "status": "corroborating"
@@ -2511,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 444,
+   "new_papers_12m": 449,
    "plan": null,
    "evidence": [
     {
