@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-18T02:04+00:00",
+ "generated_at": "2026-12-19T02:01+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-19",
   "2026-11-20",
   "2026-11-21",
   "2026-11-22",
@@ -43,7 +42,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "daily_signals": {
   "supply": [
@@ -663,15 +663,8 @@
     20,
     23
    ],
-   "indicator": {
-    "indicator": "SH.STA.SUIC.P5",
-    "name": "Suicide mortality rate (per 100,000 population)",
-    "year": 2021,
-    "value": 16.59,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
-   },
-   "new_papers_12m": 114324,
+   "indicator": null,
+   "new_papers_12m": 114501,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +674,7 @@
      "source": "European Heart Journal",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1093/eurheartj/ehag100",
-     "cited_by": 311,
+     "cited_by": 317,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +696,7 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 316,
+     "cited_by": 318,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +707,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 389,
+     "cited_by": 390,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +718,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 368,
+     "cited_by": 370,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +797,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2250,
+   "new_papers_12m": 2254,
    "plan": null,
    "evidence": [
     {
@@ -825,7 +818,7 @@
      "source": "ACM Transactions on Intelligent Systems and Technology",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3841472",
-     "cited_by": 70,
+     "cited_by": 71,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -937,7 +930,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 921,
+   "new_papers_12m": 922,
    "plan": null,
    "evidence": [
     {
@@ -1070,7 +1063,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 259,
+   "new_papers_12m": 260,
    "plan": null,
    "evidence": [
     {
@@ -1203,7 +1196,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 903,
+   "new_papers_12m": 902,
    "plan": null,
    "evidence": [
     {
@@ -1213,7 +1206,7 @@
      "source": "JOURNAL OF ACCOUNTING AND FINANCIAL MANAGEMENT",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.56201/jafm.vol.8.no8.2022.p.139.178",
-     "cited_by": 25,
+     "cited_by": 29,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1336,7 +1329,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 993,
+   "new_papers_12m": 994,
    "plan": null,
    "evidence": [
     {
@@ -1347,6 +1340,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00219592.2026.2662789",
      "cited_by": 19,
+     "problem": "food-loss",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Recent Advances in Microalgae Cultivation Systems: Toward Autonomous Architecture",
+     "date": "2026-03-12",
+     "source": "Fermentation",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/fermentation12030147",
+     "cited_by": 14,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1368,7 +1372,7 @@
      "source": "Nature",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41586-025-10084-0",
-     "cited_by": 31,
+     "cited_by": 32,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1380,17 +1384,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.scca.2026.100184",
      "cited_by": 24,
-     "problem": "food-loss",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Harvest-Now, Decrypt-Later: A Temporal Cybersecurity Risk in the Quantum Transition",
-     "date": "2025-12-18",
-     "source": "Telecom",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.3390/telecom6040100",
-     "cited_by": 47,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1471,7 +1464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 155,
+   "new_papers_12m": 156,
    "plan": {
     "predict": [
      {
@@ -1868,11 +1861,11 @@
     "indicator": "FS.AST.PRVT.GD.ZS",
     "name": "Domestic credit to private sector (% of GDP)",
     "year": 2025,
-    "value": 143.080092396055,
+    "value": 143.094972269056,
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 323,
+   "new_papers_12m": 322,
    "plan": {
     "predict": [
      {
@@ -2340,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 10061,
+   "new_papers_12m": 10087,
    "plan": null,
    "evidence": [
     {
@@ -2464,7 +2457,7 @@
     13
    ],
    "indicator": null,
-   "new_papers_12m": 131,
+   "new_papers_12m": 130,
    "plan": null,
    "evidence": [
     {
@@ -2588,7 +2581,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 449,
+   "new_papers_12m": 450,
    "plan": null,
    "evidence": [
     {
@@ -2609,7 +2602,7 @@
      "source": "Agriculture",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/agriculture16030309",
-     "cited_by": 22,
+     "cited_by": 23,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2620,7 +2613,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 60,
+     "cited_by": 61,
      "problem": "groundwater",
      "status": "corroborating"
     },
