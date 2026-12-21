@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-20T01:48+00:00",
+ "generated_at": "2026-12-21T01:59+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -43,7 +42,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 248,
+   "new_papers_12m": 249,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -593,7 +593,7 @@
      "source": "International Journal of Disaster Risk Reduction",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ijdrr.2025.105986",
-     "cited_by": 12,
+     "cited_by": 13,
      "problem": "elder-care",
      "status": "corroborating"
     }
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 114337,
+   "new_papers_12m": 114664,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +681,7 @@
      "source": "European Heart Journal",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1093/eurheartj/ehag100",
-     "cited_by": 335,
+     "cited_by": 341,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +703,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 331,
+     "cited_by": 332,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 402,
+     "cited_by": 403,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2253,
+   "new_papers_12m": 2250,
    "plan": null,
    "evidence": [
     {
@@ -847,7 +847,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 82,
+     "cited_by": 83,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -858,7 +858,7 @@
      "source": "Zenodo (CERN European Organization for Nuclear Research)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.5281/zenodo.18074323",
-     "cited_by": 56,
+     "cited_by": 57,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -1070,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 259,
+   "new_papers_12m": 260,
    "plan": null,
    "evidence": [
     {
@@ -1203,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 901,
+   "new_papers_12m": 898,
    "plan": null,
    "evidence": [
     {
@@ -1336,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 993,
+   "new_papers_12m": 1003,
    "plan": null,
    "evidence": [
     {
@@ -1463,14 +1463,7 @@
     12,
     12
    ],
-   "indicator": {
-    "indicator": "EN.ATM.PM25.MC.M3",
-    "name": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
-    "year": 2023,
-    "value": 23.4870743016258,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 155,
    "plan": {
     "predict": [
@@ -1872,7 +1865,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 323,
+   "new_papers_12m": 326,
    "plan": {
     "predict": [
      {
@@ -2340,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 10089,
+   "new_papers_12m": 10119,
    "plan": null,
    "evidence": [
     {
@@ -2471,20 +2464,9 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
    },
-   "new_papers_12m": 130,
+   "new_papers_12m": 131,
    "plan": null,
    "evidence": [
-    {
-     "tier": "research",
-     "title": "Effectiveness of a Telehealth Intervention on Functional Status, Anxiety, Depression, and Rehospitalization Among Older Adults Undergoing Coronary Artery Bypass Grafting: Randomized Controlled Trial",
-     "date": "2026-05-07",
-     "source": "JMIR Cardio",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.2196/81777",
-     "cited_by": 5,
-     "problem": "rural-doctors",
-     "status": "corroborating"
-    },
     {
      "tier": "research",
      "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care CSCW032",
@@ -2493,6 +2475,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1145/3788068",
      "cited_by": 8,
+     "problem": "rural-doctors",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Economic changes and public health resources associated with satisfaction toward the state health service system among older adults under the Universal Coverage Scheme across 77 provinces in Thailand, 2017–2024",
+     "date": "2026-03-27",
+     "source": "International Journal for Equity in Health",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1186/s12939-026-02820-3",
+     "cited_by": 6,
      "problem": "rural-doctors",
      "status": "corroborating"
     },
@@ -2595,9 +2588,20 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 450,
+   "new_papers_12m": 447,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Biosorption of Heavy Metal in Wastewater with Biochar: A Review",
+     "date": "2026-06-22",
+     "source": "Sustainability",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/su18126367",
+     "cited_by": 12,
+     "problem": "groundwater",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Neural network-based prediction of water contamination dynamics in a rapidly developing tropical region",
@@ -2639,17 +2643,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.envres.2026.123708",
      "cited_by": 18,
-     "problem": "groundwater",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Navigating Water Scarcity for Global Climate Change and Ramifications",
-     "date": "2025-12-20",
-     "source": "World Water Policy",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1002/wwp2.70055",
-     "cited_by": 29,
      "problem": "groundwater",
      "status": "corroborating"
     }
@@ -2721,14 +2714,7 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 88,
    "plan": null,
    "evidence": [
