@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-21T01:59+00:00",
+ "generated_at": "2026-12-22T03:51+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-22",
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
@@ -43,7 +42,8 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "daily_signals": {
   "supply": [
@@ -318,14 +318,7 @@
     21,
     25
    ],
-   "indicator": {
-    "indicator": "SP.POP.65UP.TO.ZS",
-    "name": "Population ages 65 and above (% of total population)",
-    "year": 2025,
-    "value": 16.017421033045,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 249,
    "plan": {
     "labor": {
@@ -663,15 +656,8 @@
     20,
     23
    ],
-   "indicator": {
-    "indicator": "SH.STA.SUIC.P5",
-    "name": "Suicide mortality rate (per 100,000 population)",
-    "year": 2021,
-    "value": 16.59,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
-   },
-   "new_papers_12m": 114664,
+   "indicator": null,
+   "new_papers_12m": 114832,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +667,7 @@
      "source": "European Heart Journal",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1093/eurheartj/ehag100",
-     "cited_by": 341,
+     "cited_by": 344,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -692,7 +678,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 360,
+     "cited_by": 362,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +689,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 332,
+     "cited_by": 333,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -796,15 +782,8 @@
     6,
     5
    ],
-   "indicator": {
-    "indicator": "SL.UEM.1524.ZS",
-    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
-    "year": 2025,
-    "value": 4.531,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
-   },
-   "new_papers_12m": 2250,
+   "indicator": null,
+   "new_papers_12m": 2251,
    "plan": null,
    "evidence": [
     {
@@ -929,15 +908,8 @@
     6,
     6
    ],
-   "indicator": {
-    "indicator": "FB.BNK.CAPA.ZS",
-    "name": "Bank capital to assets ratio (%)",
-    "year": 2024,
-    "value": 11.125634912273,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
-   },
-   "new_papers_12m": 919,
+   "indicator": null,
+   "new_papers_12m": 916,
    "plan": null,
    "evidence": [
     {
@@ -1062,14 +1034,7 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 260,
    "plan": null,
    "evidence": [
@@ -1195,15 +1160,8 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.91521506,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": 898,
+   "indicator": null,
+   "new_papers_12m": 900,
    "plan": null,
    "evidence": [
     {
@@ -1328,15 +1286,8 @@
     17,
     15
    ],
-   "indicator": {
-    "indicator": "AG.PRD.FOOD.XD",
-    "name": "Food production index (2014-2016 = 100)",
-    "year": 2024,
-    "value": 98.91,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
-   },
-   "new_papers_12m": 1003,
+   "indicator": null,
+   "new_papers_12m": 1005,
    "plan": null,
    "evidence": [
     {
@@ -1464,7 +1415,7 @@
     12
    ],
    "indicator": null,
-   "new_papers_12m": 155,
+   "new_papers_12m": 156,
    "plan": {
     "predict": [
      {
@@ -1857,15 +1808,8 @@
     4,
     8
    ],
-   "indicator": {
-    "indicator": "FS.AST.PRVT.GD.ZS",
-    "name": "Domestic credit to private sector (% of GDP)",
-    "year": 2025,
-    "value": 143.094972269056,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
-   },
-   "new_papers_12m": 326,
+   "indicator": null,
+   "new_papers_12m": 328,
    "plan": {
     "predict": [
      {
@@ -2074,12 +2018,12 @@
    "evidence": [
     {
      "tier": "research",
-     "title": "Relief or Recovery? A Comparative Policy Assessment of Household Cash Transfers and MSME Credit Support as Crisis-Response Instruments in the Philippines",
-     "date": "2026-04-30",
-     "source": "Asian Financial Economics and Policy",
+     "title": "The global housing affordability crisis: Policy options and strategies",
+     "date": "2026-12-19",
+     "source": "Real Estate Economics",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.65166/p4hr6f59",
-     "cited_by": 12,
+     "doi_or_url": "https://doi.org/10.1111/1540-6229.70088",
+     "cited_by": 80,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2193,14 +2137,7 @@
     2,
     5
    ],
-   "indicator": {
-    "indicator": "IT.NET.USER.ZS",
-    "name": "Individuals using the Internet (% of population)",
-    "year": 2025,
-    "value": 92.2589385,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 64,
    "plan": null,
    "evidence": [
@@ -2325,15 +2262,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 10119,
+   "indicator": null,
+   "new_papers_12m": 10129,
    "plan": null,
    "evidence": [
     {
@@ -2456,15 +2386,8 @@
     9,
     13
    ],
-   "indicator": {
-    "indicator": "SH.MED.PHYS.ZS",
-    "name": "Physicians (per 1,000 people)",
-    "year": 2021,
-    "value": 0.541,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
-   },
-   "new_papers_12m": 131,
+   "indicator": null,
+   "new_papers_12m": 133,
    "plan": null,
    "evidence": [
     {
