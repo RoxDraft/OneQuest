@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-26T02:53+00:00",
+ "generated_at": "2026-12-27T02:25+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
@@ -43,7 +42,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "daily_signals": {
   "supply": [
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 115171,
+   "new_papers_12m": 115426,
    "plan": null,
    "evidence": [
     {
@@ -703,7 +703,7 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 329,
+     "cited_by": 330,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 407,
+     "cited_by": 408,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +725,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 396,
+     "cited_by": 397,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2276,
+   "new_papers_12m": 2283,
    "plan": null,
    "evidence": [
     {
@@ -836,7 +836,7 @@
      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.62311/nesx/rp4jy-30072026",
-     "cited_by": 135,
+     "cited_by": 137,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -847,7 +847,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 83,
+     "cited_by": 84,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -937,7 +937,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 914,
+   "new_papers_12m": 913,
    "plan": null,
    "evidence": [
     {
@@ -947,7 +947,18 @@
      "source": "Journal of Enterprise Strategy and Management Innovation",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.65166/bh0gx302",
-     "cited_by": 22,
+     "cited_by": 23,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Impact of ESG Performance on Profitability and Firm Value: Experience of Companies Listed on the Stock Exchange of Thailand",
+     "date": "2026-01-23",
+     "source": "SAGE Open",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1177/21582440261416260",
+     "cited_by": 27,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -970,17 +981,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
      "cited_by": 31,
-     "problem": "sme-credit",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Impact of ESG Performance on Profitability and Firm Value: Experience of Companies Listed on the Stock Exchange of Thailand",
-     "date": "2026-01-01",
-     "source": "SAGE Open",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1177/21582440261416260",
-     "cited_by": 27,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1070,7 +1070,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
    },
-   "new_papers_12m": 261,
+   "new_papers_12m": 263,
    "plan": null,
    "evidence": [
     {
@@ -1203,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 906,
+   "new_papers_12m": 911,
    "plan": null,
    "evidence": [
     {
@@ -1213,7 +1213,7 @@
      "source": "JOURNAL OF ACCOUNTING AND FINANCIAL MANAGEMENT",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.56201/jafm.vol.8.no8.2022.p.139.178",
-     "cited_by": 35,
+     "cited_by": 39,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1224,7 +1224,7 @@
      "source": "Manufacturing & Service Operations Management",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1287/msom.2025.1065",
-     "cited_by": 46,
+     "cited_by": 47,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1336,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 1013,
+   "new_papers_12m": 1016,
    "plan": null,
    "evidence": [
     {
@@ -1744,23 +1744,23 @@
    "evidence": [
     {
      "tier": "research",
-     "title": "Impact of household air pollution on under 5 mortalities and ARI in sub saharan africa: evidence from demographic and health survey 2010–2020",
-     "date": "2026-02-14",
-     "source": "Scientific Reports",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1038/s41598-026-38186-3",
-     "cited_by": 11,
-     "problem": "pm25",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
      "title": "When the fire ends: Straw burning, regulation, and pollution substitution",
      "date": "2026-02-02",
      "source": "Journal of Development Economics",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.jdeveco.2026.103727",
      "cited_by": 14,
+     "problem": "pm25",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Near Real-Time Biomass Burning PM2.5 Emission Estimation to Support Environmental Health Risk Management in Northern Thailand Using FINNv2.5",
+     "date": "2026-01-17",
+     "source": "Toxics",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/toxics14010084",
+     "cited_by": 12,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1872,7 +1872,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 330,
+   "new_papers_12m": 331,
    "plan": {
     "predict": [
      {
@@ -2086,7 +2086,7 @@
      "source": "Real Estate Economics",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1111/1540-6229.70088",
-     "cited_by": 80,
+     "cited_by": 81,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2208,7 +2208,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": 61,
+   "new_papers_12m": 62,
    "plan": null,
    "evidence": [
     {
@@ -2229,7 +2229,7 @@
      "source": "Risks",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/risks14040096",
-     "cited_by": 8,
+     "cited_by": 9,
      "problem": "online-fraud",
      "status": "corroborating"
     },
@@ -2340,7 +2340,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 10231,
+   "new_papers_12m": 10260,
    "plan": null,
    "evidence": [
     {
@@ -2595,7 +2595,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 452,
+   "new_papers_12m": 454,
    "plan": null,
    "evidence": [
     {
@@ -2605,7 +2605,7 @@
      "source": "Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/su18126367",
-     "cited_by": 13,
+     "cited_by": 14,
      "problem": "groundwater",
      "status": "corroborating"
     },
