@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-27T02:25+00:00",
+ "generated_at": "2026-12-28T02:50+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
@@ -43,7 +42,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 247,
+   "new_papers_12m": 249,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 115426,
+   "new_papers_12m": 115480,
    "plan": null,
    "evidence": [
     {
@@ -725,7 +725,7 @@
      "source": "Journal of Artificial Intelligence Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 397,
+     "cited_by": 398,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -796,15 +796,8 @@
     6,
     5
    ],
-   "indicator": {
-    "indicator": "SL.UEM.1524.ZS",
-    "name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
-    "year": 2025,
-    "value": 4.531,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
-   },
-   "new_papers_12m": 2283,
+   "indicator": null,
+   "new_papers_12m": 2288,
    "plan": null,
    "evidence": [
     {
@@ -929,15 +922,8 @@
     6,
     6
    ],
-   "indicator": {
-    "indicator": "FB.BNK.CAPA.ZS",
-    "name": "Bank capital to assets ratio (%)",
-    "year": 2024,
-    "value": 11.125634912273,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
-   },
-   "new_papers_12m": 913,
+   "indicator": null,
+   "new_papers_12m": 915,
    "plan": null,
    "evidence": [
     {
@@ -1062,15 +1048,8 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
-   "new_papers_12m": 263,
+   "indicator": null,
+   "new_papers_12m": 267,
    "plan": null,
    "evidence": [
     {
@@ -1195,15 +1174,8 @@
     30,
     32
    ],
-   "indicator": {
-    "indicator": "SE.TER.ENRR",
-    "name": "School enrollment, tertiary (% gross)",
-    "year": 2025,
-    "value": 49.91521506,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
-   },
-   "new_papers_12m": 911,
+   "indicator": null,
+   "new_papers_12m": 913,
    "plan": null,
    "evidence": [
     {
@@ -1213,7 +1185,7 @@
      "source": "JOURNAL OF ACCOUNTING AND FINANCIAL MANAGEMENT",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.56201/jafm.vol.8.no8.2022.p.139.178",
-     "cited_by": 39,
+     "cited_by": 40,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1357,7 +1329,7 @@
      "source": "Fermentation",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/fermentation12030147",
-     "cited_by": 16,
+     "cited_by": 17,
      "problem": "food-loss",
      "status": "corroborating"
     },
@@ -1872,7 +1844,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 331,
+   "new_papers_12m": 332,
    "plan": {
     "predict": [
      {
@@ -2200,14 +2172,7 @@
     2,
     5
    ],
-   "indicator": {
-    "indicator": "IT.NET.USER.ZS",
-    "name": "Individuals using the Internet (% of population)",
-    "year": 2025,
-    "value": 92.2589385,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 62,
    "plan": null,
    "evidence": [
@@ -2332,15 +2297,8 @@
     30,
     30
    ],
-   "indicator": {
-    "indicator": "EG.IMP.CONS.ZS",
-    "name": "Energy imports, net (% of energy use)",
-    "year": 2024,
-    "value": 57.2704702560609,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
-   },
-   "new_papers_12m": 10260,
+   "indicator": null,
+   "new_papers_12m": 10276,
    "plan": null,
    "evidence": [
     {
@@ -2350,7 +2308,7 @@
      "source": "Journal of International Economics",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.jinteco.2026.104259",
-     "cited_by": 153,
+     "cited_by": 154,
      "problem": "energy-security",
      "status": "corroborating"
     },
@@ -2721,14 +2679,7 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 88,
    "plan": null,
    "evidence": [
