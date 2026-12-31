@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-30T03:26+00:00",
+ "generated_at": "2026-12-31T03:34+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
@@ -43,7 +42,8 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "daily_signals": {
   "supply": [
@@ -318,8 +318,15 @@
     21,
     25
    ],
-   "indicator": null,
-   "new_papers_12m": 244,
+   "indicator": {
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "name": "Population ages 65 and above (% of total population)",
+    "year": 2025,
+    "value": 16.017421033045,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
+   },
+   "new_papers_12m": 242,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -537,6 +544,17 @@
    "evidence": [
     {
      "tier": "research",
+     "title": "Effectiveness of a Telehealth Intervention on Functional Status, Anxiety, Depression, and Rehospitalization Among Older Adults Undergoing Coronary Artery Bypass Grafting: Randomized Controlled Trial",
+     "date": "2026-05-07",
+     "source": "JMIR Cardio",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.2196/81777",
+     "cited_by": 6,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care CSCW032",
      "date": "2026-04-30",
      "source": "Proceedings of the ACM on Human-Computer Interaction",
@@ -576,17 +594,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3389/fpsyg.2025.1583565",
      "cited_by": 10,
-     "problem": "elder-care",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Participatory engagement and lived experiences of early warning and preparedness in two rural communities in Kerala, South India",
-     "date": "2025-12-30",
-     "source": "International Journal of Disaster Risk Reduction",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.ijdrr.2025.105986",
-     "cited_by": 15,
      "problem": "elder-care",
      "status": "corroborating"
     }
@@ -656,8 +663,15 @@
     20,
     23
    ],
-   "indicator": null,
-   "new_papers_12m": 115308,
+   "indicator": {
+    "indicator": "SH.STA.SUIC.P5",
+    "name": "Suicide mortality rate (per 100,000 population)",
+    "year": 2021,
+    "value": 16.59,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
+   },
+   "new_papers_12m": 114913,
    "plan": null,
    "evidence": [
     {
@@ -667,7 +681,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 363,
+     "cited_by": 364,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -678,7 +692,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 340,
+     "cited_by": 344,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -689,7 +703,18 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 332,
+     "cited_by": 335,
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Holistic evaluation of large language models for medical tasks with MedHELM",
+     "date": "2026-01-20",
+     "source": "Nature Medicine",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
+     "cited_by": 329,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -700,18 +725,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 410,
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Agentic Large Language Models, a Survey",
-     "date": "2025-12-30",
-     "source": "Journal of Artificial Intelligence Research",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1613/jair.1.18675",
-     "cited_by": 401,
+     "cited_by": 412,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -790,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2279,
+   "new_papers_12m": 2273,
    "plan": null,
    "evidence": [
     {
@@ -800,7 +814,7 @@
      "source": "Information Systems Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1287/isre.2023.0461",
-     "cited_by": 73,
+     "cited_by": 74,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -822,7 +836,7 @@
      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.62311/nesx/rp4jy-30072026",
-     "cited_by": 139,
+     "cited_by": 140,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -833,7 +847,7 @@
      "source": "Journal of Experimental & Theoretical Artificial Intelligence",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/0952813x.2026.2678591",
-     "cited_by": 85,
+     "cited_by": 86,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -844,7 +858,7 @@
      "source": "Computers, Materials & Continua",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
-     "cited_by": 48,
+     "cited_by": 49,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -915,8 +929,15 @@
     6,
     6
    ],
-   "indicator": null,
-   "new_papers_12m": 913,
+   "indicator": {
+    "indicator": "FB.BNK.CAPA.ZS",
+    "name": "Bank capital to assets ratio (%)",
+    "year": 2024,
+    "value": 11.125634912273,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
+   },
+   "new_papers_12m": 907,
    "plan": null,
    "evidence": [
     {
@@ -937,7 +958,7 @@
      "source": "SAGE Open",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1177/21582440261416260",
-     "cited_by": 27,
+     "cited_by": 29,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -1041,8 +1062,15 @@
     13,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 265,
+   "indicator": {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy consumption (% of total final energy consumption)",
+    "year": 2021,
+    "value": 19,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
+   },
+   "new_papers_12m": 261,
    "plan": null,
    "evidence": [
     {
@@ -1052,7 +1080,7 @@
      "source": "Political Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.polgeo.2026.103626",
-     "cited_by": 21,
+     "cited_by": 22,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1063,7 +1091,7 @@
      "source": "Economic Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00130095.2026.2630648",
-     "cited_by": 22,
+     "cited_by": 23,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1080,23 +1108,23 @@
     },
     {
      "tier": "research",
+     "title": "The EU's recycled content targets for batteries cannot effectively drive domestic recycling without sufficient cathode production capacity",
+     "date": "2026-01-10",
+     "source": "Sustainable Production and Consumption",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1016/j.spc.2026.01.003",
+     "cited_by": 12,
+     "problem": "battery-recycling",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Assessing tin demand and supply pressures under terawatt-scale photovoltaic deployment",
      "date": "2026-01-01",
      "source": "RSC Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
      "cited_by": 31,
-     "problem": "battery-recycling",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "The Africa-Europe energy interconnection: Assessing green hydrogen suppliers for France",
-     "date": "2025-12-30",
-     "source": "Renewable and Sustainable Energy Reviews",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.rser.2025.116629",
-     "cited_by": 13,
      "problem": "battery-recycling",
      "status": "corroborating"
     }
@@ -1175,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 915,
+   "new_papers_12m": 909,
    "plan": null,
    "evidence": [
     {
@@ -1185,7 +1213,7 @@
      "source": "JOURNAL OF ACCOUNTING AND FINANCIAL MANAGEMENT",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.56201/jafm.vol.8.no8.2022.p.139.178",
-     "cited_by": 42,
+     "cited_by": 43,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     },
@@ -1308,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 1014,
+   "new_papers_12m": 1015,
    "plan": null,
    "evidence": [
     {
@@ -1443,7 +1471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 155,
+   "new_papers_12m": 156,
    "plan": {
     "predict": [
      {
@@ -1844,7 +1872,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 331,
+   "new_papers_12m": 327,
    "plan": {
     "predict": [
      {
@@ -2172,7 +2200,14 @@
     2,
     5
    ],
-   "indicator": null,
+   "indicator": {
+    "indicator": "IT.NET.USER.ZS",
+    "name": "Individuals using the Internet (% of population)",
+    "year": 2025,
+    "value": 92.2589385,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
+   },
    "new_papers_12m": 63,
    "plan": null,
    "evidence": [
@@ -2216,7 +2251,7 @@
      "source": "International journal of law, crime and justice",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.ijlcj.2026.100825",
-     "cited_by": 16,
+     "cited_by": 17,
      "problem": "online-fraud",
      "status": "corroborating"
     },
@@ -2297,8 +2332,15 @@
     30,
     30
    ],
-   "indicator": null,
-   "new_papers_12m": 10297,
+   "indicator": {
+    "indicator": "EG.IMP.CONS.ZS",
+    "name": "Energy imports, net (% of energy use)",
+    "year": 2024,
+    "value": 57.2704702560609,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
+   },
+   "new_papers_12m": 10286,
    "plan": null,
    "evidence": [
     {
@@ -2429,7 +2471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
    },
-   "new_papers_12m": 132,
+   "new_papers_12m": 131,
    "plan": null,
    "evidence": [
     {
@@ -2553,7 +2595,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 455,
+   "new_papers_12m": 453,
    "plan": null,
    "evidence": [
     {
