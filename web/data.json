@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-31T03:34+00:00",
+ "generated_at": "2027-01-01T03:42+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
@@ -43,7 +42,8 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 242,
+   "new_papers_12m": 243,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -549,7 +549,7 @@
      "source": "JMIR Cardio",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.2196/81777",
-     "cited_by": 6,
+     "cited_by": 7,
      "problem": "elder-care",
      "status": "corroborating"
     },
@@ -566,23 +566,23 @@
     },
     {
      "tier": "research",
+     "title": "Islamic Approaches to Healing: Culturally Grounded Mental Health and Psychosocial Support in Post-Conflict Aceh and Beyond",
+     "date": "2026-04-26",
+     "source": "Psikoislamedia: Jurnal Psikologi",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.22373/psikoislamedia.v11i1.34096",
+     "cited_by": 7,
+     "problem": "elder-care",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Economic changes and public health resources associated with satisfaction toward the state health service system among older adults under the Universal Coverage Scheme across 77 provinces in Thailand, 2017–2024",
      "date": "2026-03-27",
      "source": "International Journal for Equity in Health",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1186/s12939-026-02820-3",
      "cited_by": 8,
-     "problem": "elder-care",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Economic burden of dengue in Puerto Rico, 2010–2023",
-     "date": "2026-01-27",
-     "source": "Infectious Diseases of Poverty",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1186/s40249-026-01412-1",
-     "cited_by": 7,
      "problem": "elder-care",
      "status": "corroborating"
     },
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 114913,
+   "new_papers_12m": 114183,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +681,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 364,
+     "cited_by": 365,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -692,7 +692,7 @@
      "source": "Patterns",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
-     "cited_by": 344,
+     "cited_by": 348,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -703,7 +703,7 @@
      "source": "Transactions on machine learning research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.48550/arxiv.2409.07825",
-     "cited_by": 335,
+     "cited_by": 336,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,7 +714,7 @@
      "source": "Nature Medicine",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
-     "cited_by": 329,
+     "cited_by": 330,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -725,7 +725,7 @@
      "source": "IEEE Access",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 412,
+     "cited_by": 413,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2273,
+   "new_papers_12m": 2256,
    "plan": null,
    "evidence": [
     {
@@ -836,7 +836,7 @@
      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.62311/nesx/rp4jy-30072026",
-     "cited_by": 140,
+     "cited_by": 141,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -858,7 +858,7 @@
      "source": "Computers, Materials & Continua",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
-     "cited_by": 49,
+     "cited_by": 51,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -937,7 +937,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 907,
+   "new_papers_12m": 894,
    "plan": null,
    "evidence": [
     {
@@ -1062,15 +1062,8 @@
     13,
     13
    ],
-   "indicator": {
-    "indicator": "EG.FEC.RNEW.ZS",
-    "name": "Renewable energy consumption (% of total final energy consumption)",
-    "year": 2021,
-    "value": 19,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
-   },
-   "new_papers_12m": 261,
+   "indicator": null,
+   "new_papers_12m": 263,
    "plan": null,
    "evidence": [
     {
@@ -1124,7 +1117,7 @@
      "source": "RSC Sustainability",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1039/d5su00956a",
-     "cited_by": 31,
+     "cited_by": 32,
      "problem": "battery-recycling",
      "status": "corroborating"
     }
@@ -1203,7 +1196,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 909,
+   "new_papers_12m": 903,
    "plan": null,
    "evidence": [
     {
@@ -1336,7 +1329,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 1015,
+   "new_papers_12m": 1011,
    "plan": null,
    "evidence": [
     {
@@ -1471,7 +1464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 156,
+   "new_papers_12m": 155,
    "plan": {
     "predict": [
      {
@@ -1782,7 +1775,7 @@
      "source": "Scientific Reports",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41598-026-35164-7",
-     "cited_by": 12,
+     "cited_by": 13,
      "problem": "pm25",
      "status": "corroborating"
     },
@@ -1793,7 +1786,7 @@
      "source": "Forests",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/f17010081",
-     "cited_by": 12,
+     "cited_by": 13,
      "problem": "pm25",
      "status": "corroborating"
     }
@@ -1872,7 +1865,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 327,
+   "new_papers_12m": 322,
    "plan": {
     "predict": [
      {
@@ -2086,7 +2079,7 @@
      "source": "Real Estate Economics",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1111/1540-6229.70088",
-     "cited_by": 81,
+     "cited_by": 82,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2208,7 +2201,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH"
    },
-   "new_papers_12m": 63,
+   "new_papers_12m": 65,
    "plan": null,
    "evidence": [
     {
@@ -2340,7 +2333,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 10286,
+   "new_papers_12m": 10282,
    "plan": null,
    "evidence": [
     {
@@ -2471,7 +2464,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
    },
-   "new_papers_12m": 131,
+   "new_papers_12m": 130,
    "plan": null,
    "evidence": [
     {
@@ -2481,7 +2474,7 @@
      "source": "JMIR Cardio",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.2196/81777",
-     "cited_by": 6,
+     "cited_by": 7,
      "problem": "rural-doctors",
      "status": "corroborating"
     },
@@ -2595,7 +2588,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 453,
+   "new_papers_12m": 447,
    "plan": null,
    "evidence": [
     {
@@ -2627,7 +2620,7 @@
      "source": "Agriculture",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/agriculture16030309",
-     "cited_by": 25,
+     "cited_by": 26,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2638,7 +2631,7 @@
      "source": "C – Journal of Carbon Research",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/c12010007",
-     "cited_by": 66,
+     "cited_by": 68,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2721,14 +2714,7 @@
     29,
     32
    ],
-   "indicator": {
-    "indicator": "ER.H2O.FWST.ZS",
-    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
-    "year": 2022,
-    "value": 23.01393518,
-    "source": "World Bank WDI",
-    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
-   },
+   "indicator": null,
    "new_papers_12m": 88,
    "plan": null,
    "evidence": [
