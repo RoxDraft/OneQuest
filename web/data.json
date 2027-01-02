@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2027-01-01T03:42+00:00",
+ "generated_at": "2027-01-02T03:17+00:00",
  "weights": {
   "scale": 0.3,
   "neglect": 0.25,
@@ -14,7 +14,6 @@
   "social": "เสียงจากโซเชียล"
  },
  "dates": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
@@ -43,7 +42,8 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "daily_signals": {
   "supply": [
@@ -326,7 +326,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TH"
    },
-   "new_papers_12m": 243,
+   "new_papers_12m": 231,
    "plan": {
     "labor": {
      "note": "ตัวเลขทั้งหมดเป็นค่าสมมติ ต้องแทนด้วยข้อมูลจริงก่อนใช้",
@@ -671,7 +671,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=TH"
    },
-   "new_papers_12m": 114183,
+   "new_papers_12m": 107843,
    "plan": null,
    "evidence": [
     {
@@ -681,7 +681,7 @@
      "source": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/widm.70111",
-     "cited_by": 365,
+     "cited_by": 367,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -693,6 +693,17 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.patter.2026.101517",
      "cited_by": 348,
+     "problem": "mental-health",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "Reliability of LLMs as medical assistants for the general public: a randomized preregistered study",
+     "date": "2026-02-09",
+     "source": "Nature Medicine",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1038/s41591-025-04074-y",
+     "cited_by": 331,
      "problem": "mental-health",
      "status": "corroborating"
     },
@@ -714,18 +725,7 @@
      "source": "Nature Medicine",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1038/s41591-025-04151-2",
-     "cited_by": 330,
-     "problem": "mental-health",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
-     "date": "2026-01-01",
-     "source": "IEEE Access",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1109/access.2026.3698694",
-     "cited_by": 413,
+     "cited_by": 331,
      "problem": "mental-health",
      "status": "corroborating"
     }
@@ -804,7 +804,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=TH"
    },
-   "new_papers_12m": 2256,
+   "new_papers_12m": 2050,
    "plan": null,
    "evidence": [
     {
@@ -836,7 +836,7 @@
      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.62311/nesx/rp4jy-30072026",
-     "cited_by": 141,
+     "cited_by": 143,
      "problem": "ai-jobs",
      "status": "corroborating"
     },
@@ -853,12 +853,12 @@
     },
     {
      "tier": "research",
-     "title": "AI Agents in Finance and Fintech: A Scientific Review of Agent-Based Systems, Applications, and Future Horizons",
-     "date": "2026-01-01",
-     "source": "Computers, Materials & Continua",
+     "title": "Algorithmic anxiety: AI, work, and the evolving psychological contract in digital discourse",
+     "date": "2026-02-17",
+     "source": "Frontiers in Psychology",
      "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.32604/cmc.2025.069678",
-     "cited_by": 51,
+     "doi_or_url": "https://doi.org/10.3389/fpsyg.2026.1745164",
+     "cited_by": 45,
      "problem": "ai-jobs",
      "status": "corroborating"
     }
@@ -937,9 +937,20 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS?locations=TH"
    },
-   "new_papers_12m": 894,
+   "new_papers_12m": 856,
    "plan": null,
    "evidence": [
+    {
+     "tier": "research",
+     "title": "Digital Reach, Consumption, and Equity Market Deepening: Evidence from ASEAN-5",
+     "date": "2026-04-30",
+     "source": "Asian Financial Economics and Policy",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.65166/nxnfqv94",
+     "cited_by": 23,
+     "problem": "sme-credit",
+     "status": "corroborating"
+    },
     {
      "tier": "research",
      "title": "Macroeconomic and Structural Determinants of Formal Business Entry in ASEAN: Evidence from a Linear Mixed-Effects Model Using World Development Indicators",
@@ -947,7 +958,7 @@
      "source": "Journal of Enterprise Strategy and Management Innovation",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.65166/bh0gx302",
-     "cited_by": 23,
+     "cited_by": 27,
      "problem": "sme-credit",
      "status": "corroborating"
     },
@@ -981,17 +992,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1002/wene.70020",
      "cited_by": 31,
-     "problem": "sme-credit",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Actor collaboration in the implementation of business licensing integrated with the land use framework: Indonesian case study",
-     "date": "2026-01-01",
-     "source": "Urban Governance",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.ugj.2025.10.003",
-     "cited_by": 22,
      "problem": "sme-credit",
      "status": "corroborating"
     }
@@ -1062,8 +1062,15 @@
     13,
     13
    ],
-   "indicator": null,
-   "new_papers_12m": 263,
+   "indicator": {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy consumption (% of total final energy consumption)",
+    "year": 2021,
+    "value": 19,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=TH"
+   },
+   "new_papers_12m": 240,
    "plan": null,
    "evidence": [
     {
@@ -1084,7 +1091,18 @@
      "source": "Economic Geography",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1080/00130095.2026.2630648",
-     "cited_by": 23,
+     "cited_by": 24,
+     "problem": "battery-recycling",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
+     "title": "The Electric Vehicle Transition in Emerging Economies",
+     "date": "2026-02-12",
+     "source": "Vehicles",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.3390/vehicles8020037",
+     "cited_by": 11,
      "problem": "battery-recycling",
      "status": "corroborating"
     },
@@ -1107,17 +1125,6 @@
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.spc.2026.01.003",
      "cited_by": 12,
-     "problem": "battery-recycling",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Assessing tin demand and supply pressures under terawatt-scale photovoltaic deployment",
-     "date": "2026-01-01",
-     "source": "RSC Sustainability",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1039/d5su00956a",
-     "cited_by": 32,
      "problem": "battery-recycling",
      "status": "corroborating"
     }
@@ -1196,7 +1203,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH"
    },
-   "new_papers_12m": 903,
+   "new_papers_12m": 822,
    "plan": null,
    "evidence": [
     {
@@ -1234,23 +1241,23 @@
     },
     {
      "tier": "research",
+     "title": "Adaptive and risk recovery strategies for enhancing supply chain network resilience: a cascading failure perspective",
+     "date": "2026-02-16",
+     "source": "Annals of Operations Research",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.1007/s10479-026-07070-8",
+     "cited_by": 21,
+     "problem": "semiconductor-skills",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "An Interdisciplinary Framework for the Development of Intelligent Accounting, Automation Systems Integrating: Predictive Risk Analytics and Dynamic Internal Control Mechanisms to Enhance Regulatory Compliance and Fraud Mitigation in High-Risk Economic Sectors",
      "date": "2026-01-07",
      "source": "International Journal of Innovative Science and Research Technology (IJISRT)",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.38124/ijisrt/25dec1138",
      "cited_by": 23,
-     "problem": "semiconductor-skills",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Assessing Green Public Supply Chains Resilience Under Carbon Neutrality Goals: A Multi-Agent Reinforcement Learning Framework",
-     "date": "2026-01-01",
-     "source": "IEEE Access",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1109/access.2026.3720389",
-     "cited_by": 21,
      "problem": "semiconductor-skills",
      "status": "corroborating"
     }
@@ -1329,7 +1336,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=TH"
    },
-   "new_papers_12m": 1011,
+   "new_papers_12m": 934,
    "plan": null,
    "evidence": [
     {
@@ -1383,7 +1390,7 @@
      "source": "Sustainable Chemistry for Climate Action",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1016/j.scca.2026.100184",
-     "cited_by": 25,
+     "cited_by": 26,
      "problem": "food-loss",
      "status": "corroborating"
     }
@@ -1464,7 +1471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=TH"
    },
-   "new_papers_12m": 155,
+   "new_papers_12m": 148,
    "plan": {
     "predict": [
      {
@@ -1865,7 +1872,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=TH"
    },
-   "new_papers_12m": 322,
+   "new_papers_12m": 310,
    "plan": {
     "predict": [
      {
@@ -2085,23 +2092,23 @@
     },
     {
      "tier": "research",
+     "title": "Relief or Recovery? A Comparative Policy Assessment of Household Cash Transfers and MSME Credit Support as Crisis-Response Instruments in the Philippines",
+     "date": "2026-04-30",
+     "source": "Asian Financial Economics and Policy",
+     "domain": "openalex.org",
+     "doi_or_url": "https://doi.org/10.65166/p4hr6f59",
+     "cited_by": 19,
+     "problem": "household-debt",
+     "status": "corroborating"
+    },
+    {
+     "tier": "research",
      "title": "Family business performance: the role of dynamic capabilities, entrepreneurial orientation, and socioemotional wealth",
      "date": "2026-02-07",
      "source": "Review of Managerial Science",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.1007/s11846-026-00992-4",
      "cited_by": 20,
-     "problem": "household-debt",
-     "status": "corroborating"
-    },
-    {
-     "tier": "research",
-     "title": "Motivations and challenges in adopting food security strategies: Insights from rural Indonesia",
-     "date": "2026-01-23",
-     "source": "Social Sciences & Humanities Open",
-     "domain": "openalex.org",
-     "doi_or_url": "https://doi.org/10.1016/j.ssaho.2026.102497",
-     "cited_by": 14,
      "problem": "household-debt",
      "status": "corroborating"
     },
@@ -2333,7 +2340,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TH"
    },
-   "new_papers_12m": 10282,
+   "new_papers_12m": 9618,
    "plan": null,
    "evidence": [
     {
@@ -2464,7 +2471,7 @@
     "source": "World Bank WDI",
     "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=TH"
    },
-   "new_papers_12m": 130,
+   "new_papers_12m": 122,
    "plan": null,
    "evidence": [
     {
@@ -2588,7 +2595,7 @@
     0
    ],
    "indicator": null,
-   "new_papers_12m": 447,
+   "new_papers_12m": 418,
    "plan": null,
    "evidence": [
     {
@@ -2620,7 +2627,7 @@
      "source": "Agriculture",
      "domain": "openalex.org",
      "doi_or_url": "https://doi.org/10.3390/agriculture16030309",
-     "cited_by": 26,
+     "cited_by": 27,
      "problem": "groundwater",
      "status": "corroborating"
     },
@@ -2714,8 +2721,15 @@
     29,
     32
    ],
-   "indicator": null,
-   "new_papers_12m": 88,
+   "indicator": {
+    "indicator": "ER.H2O.FWST.ZS",
+    "name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
+    "year": 2022,
+    "value": 23.01393518,
+    "source": "World Bank WDI",
+    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=TH"
+   },
+   "new_papers_12m": 89,
    "plan": null,
    "evidence": [
     {
